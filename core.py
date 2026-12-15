@@ -112,3 +112,18 @@ def evaluate_recommender(df, k=5, seed=7):
         hits_h += r.AttractionId in rec.recommend(liked, mode=r.VisitMode, k=k).AttractionId.values
         hits_p += r.AttractionId in [rec.items.AttractionId[i] for i in pop if rec.items.AttractionId[i] not in liked][:k]
     return dict(users=n, hybrid=hits_h / n, popularity=hits_p / n)
+
+VIBE_MAP = {"Beaches": "Beach", "Historic Sites": "Museum", "History Museums": "Museum", "Speciality Museums": "Museum", "Ballets": "Museum",
+            "Religious Sites": "Temple", "Ancient Ruins": "Temple", "Flea & Street Markets": "Market", "Neighborhoods": "Market",
+            "Points of Interest & Landmarks": "Market", "National Parks": "Park", "Nature & Wildlife Areas": "Park", "Waterfalls": "Park",
+            "Volcanos": "Park", "Caverns & Caves": "Park", "Water Parks": "Park", "Spas": "Beach"}
+VIBES = ["Beach", "Museum", "Temple", "Market", "Park"]
+
+def vibe_stats(df):
+    """Expected rating + visit-mode mix per vibe, learned from the 52,930 rated visits (used to rank the unrated world catalog)."""
+    d = df.assign(Vibe=df.AttractionType.map(VIBE_MAP))
+    share = pd.crosstab(d.Vibe, d.VisitMode, normalize="index"); lift = share / d.VisitMode.value_counts(normalize=True)
+    return d.groupby("Vibe").Rating.mean(), lift
+
+def load_world(path="world_catalog.csv"):
+    return pd.read_csv(path)

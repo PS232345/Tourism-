@@ -1,0 +1,1683 @@
+AttractionId,Attraction,Vibe,City,Country,Continent,Rated
+369,Kuta Beach - Bali,Beach,Bali,Indonesia,Asia,True
+481,Nusa Dua Beach,Beach,Bali,Indonesia,Asia,True
+640,Sacred Monkey Forest Sanctuary,Park,Bali,Indonesia,Asia,True
+650,Sanur Beach,Beach,Bali,Indonesia,Asia,True
+673,Seminyak Beach,Beach,Bali,Indonesia,Asia,True
+737,Tanah Lot Temple,Temple,Bali,Indonesia,Asia,True
+748,Tegalalang Rice Terrace,Market,Bali,Indonesia,Asia,True
+749,Tegenungan Waterfall,Park,Bali,Indonesia,Asia,True
+824,Uluwatu Temple,Temple,Bali,Indonesia,Asia,True
+841,Waterbom Bali,Park,Bali,Indonesia,Asia,True
+877,Balekambang Beach,Beach,Malang,Indonesia,Asia,True
+888,Bromo Tengger Semeru National Park,Park,Malang,Indonesia,Asia,True
+897,Coban Rondo Waterfall,Park,Malang,Indonesia,Asia,True
+913,Goa Cina Beach,Beach,Malang,Indonesia,Asia,True
+920,Jodipan Colorful Village,Market,Malang,Indonesia,Asia,True
+928,Khayangan Reflexology & Massage,Beach,Malang,Indonesia,Asia,True
+937,Malang City Square,Market,Malang,Indonesia,Asia,True
+947,Mount Semeru Volcano,Park,Malang,Indonesia,Asia,True
+949,Museum Malang Tempo Doeloe,Museum,Malang,Indonesia,Asia,True
+975,Sempu Island,Park,Malang,Indonesia,Asia,True
+1133,Jomblang Cave,Park,Yogyakarta,Indonesia,Asia,True
+1137,Kalibiru National Park,Park,Yogyakarta,Indonesia,Asia,True
+1166,Malioboro Road,Market,Yogyakarta,Indonesia,Asia,True
+1171,Merapi Volcano,Park,Yogyakarta,Indonesia,Asia,True
+1220,Ramayana Ballet at Prambanan,Museum,Yogyakarta,Indonesia,Asia,True
+1225,Ratu Boko Temple,Temple,Yogyakarta,Indonesia,Asia,True
+1238,Sewu Temple,Temple,Yogyakarta,Indonesia,Asia,True
+1278,Ullen Sentalu Museum,Museum,Yogyakarta,Indonesia,Asia,True
+1280,Water Castle (Tamansari),Market,Yogyakarta,Indonesia,Asia,True
+1297,Yogyakarta Palace,Museum,Yogyakarta,Indonesia,Asia,True
+1302,Art Gallery - South Region,Museum,South Region,Cameroon,Africa,False
+1303,Farmers' Market - South Region,Market,South Region,Cameroon,Africa,False
+1304,Night Market - South Region,Market,South Region,Cameroon,Africa,False
+1305,Cathedral - South Region,Temple,South Region,Cameroon,Africa,False
+1306,Eco Park - Douala,Park,Douala,Cameroon,Africa,False
+1307,Art Gallery - Douala,Museum,Douala,Cameroon,Africa,False
+1308,Paradise Beach - Douala,Beach,Douala,Cameroon,Africa,False
+1309,Sacred Shrine - Douala,Temple,Douala,Cameroon,Africa,False
+1310,Crystal Bay - N'Djamena,Beach,N'Djamena,Chad,Africa,False
+1311,Farmers' Market - N'Djamena,Market,N'Djamena,Chad,Africa,False
+1312,Cultural Heritage Center - N'Djamena,Museum,N'Djamena,Chad,Africa,False
+1313,Farmers' Market - N'Djamena,Market,N'Djamena,Chad,Africa,False
+1314,National Park - Kigali Province,Park,Kigali Province,Rwanda,Africa,False
+1315,Crystal Bay - Kigali Province,Beach,Kigali Province,Rwanda,Africa,False
+1316,Science Museum - Kigali Province,Museum,Kigali Province,Rwanda,Africa,False
+1317,Cathedral - Kigali Province,Temple,Kigali Province,Rwanda,Africa,False
+1318,Golden Sand Beach - Kigali,Beach,Kigali,Rwanda,Africa,False
+1319,Grand Mosque - Kigali,Temple,Kigali,Rwanda,Africa,False
+1320,Local Bazaar - Kigali,Market,Kigali,Rwanda,Africa,False
+1321,Cultural Heritage Center - Kigali,Museum,Kigali,Rwanda,Africa,False
+1322,Sunset Cove - Addis Ababa,Beach,Addis Ababa,Ethiopia,Africa,False
+1323,National Park - Addis Ababa,Park,Addis Ababa,Ethiopia,Africa,False
+1324,Farmers' Market - Addis Ababa,Market,Addis Ababa,Ethiopia,Africa,False
+1325,Eco Park - Addis Ababa,Park,Addis Ababa,Ethiopia,Africa,False
+1326,Ancient Temple - Karen,Temple,Karen,Kenya,Africa,False
+1327,National Park - Karen,Park,Karen,Kenya,Africa,False
+1328,Cathedral - Karen,Temple,Karen,Kenya,Africa,False
+1329,Golden Sand Beach - Karen,Beach,Karen,Kenya,Africa,False
+1330,Cathedral - Kenya,Temple,Kenya,Kenya,Africa,False
+1331,Cultural Heritage Center - Kenya,Museum,Kenya,Kenya,Africa,False
+1332,Crystal Bay - Kenya,Beach,Kenya,Kenya,Africa,False
+1333,Grand Mosque - Kenya,Temple,Kenya,Kenya,Africa,False
+1334,Sacred Shrine - Shimoni,Temple,Shimoni,Kenya,Africa,False
+1335,Ancient Temple - Shimoni,Temple,Shimoni,Kenya,Africa,False
+1336,Cathedral - Shimoni,Temple,Shimoni,Kenya,Africa,False
+1337,History Museum - Shimoni,Museum,Shimoni,Kenya,Africa,False
+1338,Local Bazaar - Mauritius,Market,Mauritius,Mauritius,Africa,False
+1339,National Park - Mauritius,Park,Mauritius,Mauritius,Africa,False
+1340,Night Market - Mauritius,Market,Mauritius,Mauritius,Africa,False
+1341,Paradise Beach - Mauritius,Beach,Mauritius,Mauritius,Africa,False
+1342,Farmers' Market - Bel Ombre,Market,Bel Ombre,Mauritius,Africa,False
+1343,History Museum - Bel Ombre,Museum,Bel Ombre,Mauritius,Africa,False
+1344,Flea Market - Bel Ombre,Market,Bel Ombre,Mauritius,Africa,False
+1345,Grand Mosque - Bel Ombre,Temple,Bel Ombre,Mauritius,Africa,False
+1346,History Museum - Quatre Bornes,Museum,Quatre Bornes,Mauritius,Africa,False
+1347,Sacred Shrine - Quatre Bornes,Temple,Quatre Bornes,Mauritius,Africa,False
+1348,Golden Sand Beach - Quatre Bornes,Beach,Quatre Bornes,Mauritius,Africa,False
+1349,Sunset Cove - Quatre Bornes,Beach,Quatre Bornes,Mauritius,Africa,False
+1350,Farmers' Market - Cerf Island,Market,Cerf Island,Seychelles,Africa,False
+1351,Local Bazaar - Cerf Island,Market,Cerf Island,Seychelles,Africa,False
+1352,Cathedral - Cerf Island,Temple,Cerf Island,Seychelles,Africa,False
+1353,Cathedral - Cerf Island,Temple,Cerf Island,Seychelles,Africa,False
+1354,Night Market - Mahe Island,Market,Mahe Island,Seychelles,Africa,False
+1355,Cathedral - Mahe Island,Temple,Mahe Island,Seychelles,Africa,False
+1356,History Museum - Mahe Island,Museum,Mahe Island,Seychelles,Africa,False
+1357,Sacred Shrine - Mahe Island,Temple,Mahe Island,Seychelles,Africa,False
+1358,Botanical Garden - Victoria,Park,Victoria,Seychelles,Africa,False
+1359,Sunset Cove - Victoria,Beach,Victoria,Seychelles,Africa,False
+1360,Cultural Heritage Center - Victoria,Museum,Victoria,Seychelles,Africa,False
+1361,Science Museum - Victoria,Museum,Victoria,Seychelles,Africa,False
+1362,Night Market - Port Sudan,Market,Port Sudan,Sudan,Africa,False
+1363,Farmers' Market - Port Sudan,Market,Port Sudan,Sudan,Africa,False
+1364,Science Museum - Port Sudan,Museum,Port Sudan,Sudan,Africa,False
+1365,Sunset Cove - Port Sudan,Beach,Port Sudan,Sudan,Africa,False
+1366,Farmers' Market - Sudan,Market,Sudan,Sudan,Africa,False
+1367,Botanical Garden - Sudan,Park,Sudan,Sudan,Africa,False
+1368,History Museum - Sudan,Museum,Sudan,Sudan,Africa,False
+1369,Golden Sand Beach - Sudan,Beach,Sudan,Sudan,Africa,False
+1370,Golden Sand Beach - Khartoum,Beach,Khartoum,Sudan,Africa,False
+1371,Botanical Garden - Khartoum,Park,Khartoum,Sudan,Africa,False
+1372,Paradise Beach - Khartoum,Beach,Khartoum,Sudan,Africa,False
+1373,Eco Park - Khartoum,Park,Khartoum,Sudan,Africa,False
+1374,Night Market - Arusha,Market,Arusha,Tanzania,Africa,False
+1375,Flea Market - Arusha,Market,Arusha,Tanzania,Africa,False
+1376,Farmers' Market - Arusha,Market,Arusha,Tanzania,Africa,False
+1377,Night Market - Arusha,Market,Arusha,Tanzania,Africa,False
+1378,Golden Sand Beach - Dar es Salaam,Beach,Dar es Salaam,Tanzania,Africa,False
+1379,Cathedral - Dar es Salaam,Temple,Dar es Salaam,Tanzania,Africa,False
+1380,National Park - Dar es Salaam,Park,Dar es Salaam,Tanzania,Africa,False
+1381,Crystal Bay - Dar es Salaam,Beach,Dar es Salaam,Tanzania,Africa,False
+1382,Wildlife Reserve - Zanzibar Island,Park,Zanzibar Island,Tanzania,Africa,False
+1383,Flea Market - Zanzibar Island,Market,Zanzibar Island,Tanzania,Africa,False
+1384,Crystal Bay - Zanzibar Island,Beach,Zanzibar Island,Tanzania,Africa,False
+1385,Golden Sand Beach - Zanzibar Island,Beach,Zanzibar Island,Tanzania,Africa,False
+1386,Sacred Shrine - Kampala,Temple,Kampala,Uganda,Africa,False
+1387,Grand Mosque - Kampala,Temple,Kampala,Uganda,Africa,False
+1388,Botanical Garden - Kampala,Park,Kampala,Uganda,Africa,False
+1389,Crystal Bay - Kampala,Beach,Kampala,Uganda,Africa,False
+1390,Sunset Cove - Lusaka,Beach,Lusaka,Zambia,Africa,False
+1391,Cultural Heritage Center - Lusaka,Museum,Lusaka,Zambia,Africa,False
+1392,Art Gallery - Lusaka,Museum,Lusaka,Zambia,Africa,False
+1393,Ancient Temple - Lusaka,Temple,Lusaka,Zambia,Africa,False
+1394,History Museum - Victoria Falls,Museum,Victoria Falls,Zambia,Africa,False
+1395,Golden Sand Beach - Victoria Falls,Beach,Victoria Falls,Zambia,Africa,False
+1396,Cultural Heritage Center - Victoria Falls,Museum,Victoria Falls,Zambia,Africa,False
+1397,National Park - Victoria Falls,Park,Victoria Falls,Zambia,Africa,False
+1398,Flea Market - Solwezi,Market,Solwezi,Zambia,Africa,False
+1399,Grand Mosque - Solwezi,Temple,Solwezi,Zambia,Africa,False
+1400,Science Museum - Solwezi,Museum,Solwezi,Zambia,Africa,False
+1401,Eco Park - Solwezi,Park,Solwezi,Zambia,Africa,False
+1402,Local Bazaar - Harare,Market,Harare,Zimbabwe,Africa,False
+1403,Golden Sand Beach - Harare,Beach,Harare,Zimbabwe,Africa,False
+1404,Science Museum - Harare,Museum,Harare,Zimbabwe,Africa,False
+1405,History Museum - Harare,Museum,Harare,Zimbabwe,Africa,False
+1406,Paradise Beach - Algiers,Beach,Algiers,Algeria,Africa,False
+1407,Crystal Bay - Algiers,Beach,Algiers,Algeria,Africa,False
+1408,Flea Market - Algiers,Market,Algiers,Algeria,Africa,False
+1409,Ancient Temple - Algiers,Temple,Algiers,Algeria,Africa,False
+1410,Eco Park - Oran,Park,Oran,Algeria,Africa,False
+1411,Golden Sand Beach - Oran,Beach,Oran,Algeria,Africa,False
+1412,Cultural Heritage Center - Oran,Museum,Oran,Algeria,Africa,False
+1413,Farmers' Market - Oran,Market,Oran,Algeria,Africa,False
+1414,Art Gallery - Alger,Museum,Alger,Algeria,Africa,False
+1415,Night Market - Alger,Market,Alger,Algeria,Africa,False
+1416,Night Market - Alger,Market,Alger,Algeria,Africa,False
+1417,Botanical Garden - Alger,Park,Alger,Algeria,Africa,False
+1418,Cathedral - Ad Duqqi,Temple,Ad Duqqi,Egypt,Africa,False
+1419,Sacred Shrine - Ad Duqqi,Temple,Ad Duqqi,Egypt,Africa,False
+1420,Paradise Beach - Ad Duqqi,Beach,Ad Duqqi,Egypt,Africa,False
+1421,Golden Sand Beach - Ad Duqqi,Beach,Ad Duqqi,Egypt,Africa,False
+1422,Ancient Temple - Al Rehab,Temple,Al Rehab,Egypt,Africa,False
+1423,Flea Market - Al Rehab,Market,Al Rehab,Egypt,Africa,False
+1424,Botanical Garden - Al Rehab,Park,Al Rehab,Egypt,Africa,False
+1425,Botanical Garden - Al Rehab,Park,Al Rehab,Egypt,Africa,False
+1426,Flea Market - El Alamein,Market,El Alamein,Egypt,Africa,False
+1427,Local Bazaar - El Alamein,Market,El Alamein,Egypt,Africa,False
+1428,Grand Mosque - El Alamein,Temple,El Alamein,Egypt,Africa,False
+1429,History Museum - El Alamein,Museum,El Alamein,Egypt,Africa,False
+1430,Cathedral - Oujda,Temple,Oujda,Morocco,Africa,False
+1431,Cultural Heritage Center - Oujda,Museum,Oujda,Morocco,Africa,False
+1432,Grand Mosque - Oujda,Temple,Oujda,Morocco,Africa,False
+1433,Crystal Bay - Oujda,Beach,Oujda,Morocco,Africa,False
+1434,Farmers' Market - Chefchaouen,Market,Chefchaouen,Morocco,Africa,False
+1435,Art Gallery - Chefchaouen,Museum,Chefchaouen,Morocco,Africa,False
+1436,Art Gallery - Chefchaouen,Museum,Chefchaouen,Morocco,Africa,False
+1437,Art Gallery - Chefchaouen,Museum,Chefchaouen,Morocco,Africa,False
+1438,Sacred Shrine - Merzouga,Temple,Merzouga,Morocco,Africa,False
+1439,Sacred Shrine - Merzouga,Temple,Merzouga,Morocco,Africa,False
+1440,Wildlife Reserve - Merzouga,Park,Merzouga,Morocco,Africa,False
+1441,Art Gallery - Merzouga,Museum,Merzouga,Morocco,Africa,False
+1442,Science Museum - Bizerte,Museum,Bizerte,Tunisia,Africa,False
+1443,Crystal Bay - Bizerte,Beach,Bizerte,Tunisia,Africa,False
+1444,Art Gallery - Bizerte,Museum,Bizerte,Tunisia,Africa,False
+1445,National Park - Bizerte,Park,Bizerte,Tunisia,Africa,False
+1446,Art Gallery - Carthage,Museum,Carthage,Tunisia,Africa,False
+1447,Night Market - Carthage,Market,Carthage,Tunisia,Africa,False
+1448,Local Bazaar - Carthage,Market,Carthage,Tunisia,Africa,False
+1449,Ancient Temple - Carthage,Temple,Carthage,Tunisia,Africa,False
+1450,Crystal Bay - Tunis,Beach,Tunis,Tunisia,Africa,False
+1451,History Museum - Tunis,Museum,Tunis,Tunisia,Africa,False
+1452,Sunset Cove - Tunis,Beach,Tunis,Tunisia,Africa,False
+1453,Sacred Shrine - Tunis,Temple,Tunis,Tunisia,Africa,False
+1454,Grand Mosque - Luanda,Temple,Luanda,Angola,Africa,False
+1455,Sacred Shrine - Luanda,Temple,Luanda,Angola,Africa,False
+1456,Sunset Cove - Luanda,Beach,Luanda,Angola,Africa,False
+1457,Grand Mosque - Luanda,Temple,Luanda,Angola,Africa,False
+1458,Cathedral - Gaborone,Temple,Gaborone,Botswana,Africa,False
+1459,Sunset Cove - Gaborone,Beach,Gaborone,Botswana,Africa,False
+1460,Ancient Temple - Gaborone,Temple,Gaborone,Botswana,Africa,False
+1461,Art Gallery - Gaborone,Museum,Gaborone,Botswana,Africa,False
+1462,Science Museum - Botswana,Museum,Botswana,Botswana,Africa,False
+1463,Cultural Heritage Center - Botswana,Museum,Botswana,Botswana,Africa,False
+1464,Wildlife Reserve - Botswana,Park,Botswana,Botswana,Africa,False
+1465,Sunset Cove - Botswana,Beach,Botswana,Botswana,Africa,False
+1466,Cathedral - Chintheche,Temple,Chintheche,Malawi,Africa,False
+1467,Crystal Bay - Chintheche,Beach,Chintheche,Malawi,Africa,False
+1468,Wildlife Reserve - Chintheche,Park,Chintheche,Malawi,Africa,False
+1469,Cultural Heritage Center - Chintheche,Museum,Chintheche,Malawi,Africa,False
+1470,Cultural Heritage Center - Mozambique,Museum,Mozambique,Mozambique,Africa,False
+1471,Flea Market - Mozambique,Market,Mozambique,Mozambique,Africa,False
+1472,Golden Sand Beach - Mozambique,Beach,Mozambique,Mozambique,Africa,False
+1473,Flea Market - Mozambique,Market,Mozambique,Mozambique,Africa,False
+1474,Flea Market - Tofinho,Market,Tofinho,Mozambique,Africa,False
+1475,Ancient Temple - Tofinho,Temple,Tofinho,Mozambique,Africa,False
+1476,Cultural Heritage Center - Tofinho,Museum,Tofinho,Mozambique,Africa,False
+1477,National Park - Tofinho,Park,Tofinho,Mozambique,Africa,False
+1478,Paradise Beach - Maputo,Beach,Maputo,Mozambique,Africa,False
+1479,Paradise Beach - Maputo,Beach,Maputo,Mozambique,Africa,False
+1480,National Park - Maputo,Park,Maputo,Mozambique,Africa,False
+1481,Night Market - Maputo,Market,Maputo,Mozambique,Africa,False
+1482,Cultural Heritage Center - Swakopmund,Museum,Swakopmund,Namibia,Africa,False
+1483,Farmers' Market - Swakopmund,Market,Swakopmund,Namibia,Africa,False
+1484,Sunset Cove - Swakopmund,Beach,Swakopmund,Namibia,Africa,False
+1485,Local Bazaar - Swakopmund,Market,Swakopmund,Namibia,Africa,False
+1486,Science Museum - Walvis Bay,Museum,Walvis Bay,Namibia,Africa,False
+1487,Wildlife Reserve - Walvis Bay,Park,Walvis Bay,Namibia,Africa,False
+1488,Art Gallery - Walvis Bay,Museum,Walvis Bay,Namibia,Africa,False
+1489,Art Gallery - Walvis Bay,Museum,Walvis Bay,Namibia,Africa,False
+1490,Flea Market - Windhoek,Market,Windhoek,Namibia,Africa,False
+1491,Crystal Bay - Windhoek,Beach,Windhoek,Namibia,Africa,False
+1492,Science Museum - Windhoek,Museum,Windhoek,Namibia,Africa,False
+1493,Botanical Garden - Windhoek,Park,Windhoek,Namibia,Africa,False
+1494,Night Market - Johannesburg South,Market,Johannesburg South,South Africa,Africa,False
+1495,Wildlife Reserve - Johannesburg South,Park,Johannesburg South,South Africa,Africa,False
+1496,Crystal Bay - Johannesburg South,Beach,Johannesburg South,South Africa,Africa,False
+1497,Science Museum - Johannesburg South,Museum,Johannesburg South,South Africa,Africa,False
+1498,Art Gallery - Kemptonpark,Museum,Kemptonpark,South Africa,Africa,False
+1499,Wildlife Reserve - Kemptonpark,Park,Kemptonpark,South Africa,Africa,False
+1500,Cultural Heritage Center - Kemptonpark,Museum,Kemptonpark,South Africa,Africa,False
+1501,Cathedral - Kemptonpark,Temple,Kemptonpark,South Africa,Africa,False
+1502,National Park - Benoni,Park,Benoni,South Africa,Africa,False
+1503,Eco Park - Benoni,Park,Benoni,South Africa,Africa,False
+1504,Eco Park - Benoni,Park,Benoni,South Africa,Africa,False
+1505,Eco Park - Benoni,Park,Benoni,South Africa,Africa,False
+1506,Grand Mosque - Ouagadougou,Temple,Ouagadougou,Burkina Faso,Africa,False
+1507,Art Gallery - Ouagadougou,Museum,Ouagadougou,Burkina Faso,Africa,False
+1508,National Park - Ouagadougou,Park,Ouagadougou,Burkina Faso,Africa,False
+1509,Night Market - Ouagadougou,Market,Ouagadougou,Burkina Faso,Africa,False
+1510,Farmers' Market - Santa Maria,Market,Santa Maria,Cape Verde,Africa,False
+1511,Local Bazaar - Santa Maria,Market,Santa Maria,Cape Verde,Africa,False
+1512,Golden Sand Beach - Santa Maria,Beach,Santa Maria,Cape Verde,Africa,False
+1513,Grand Mosque - Santa Maria,Temple,Santa Maria,Cape Verde,Africa,False
+1514,Grand Mosque - Abidjan,Temple,Abidjan,Côte d'Ivoire,Africa,False
+1515,Golden Sand Beach - Abidjan,Beach,Abidjan,Côte d'Ivoire,Africa,False
+1516,Golden Sand Beach - Abidjan,Beach,Abidjan,Côte d'Ivoire,Africa,False
+1517,Wildlife Reserve - Abidjan,Park,Abidjan,Côte d'Ivoire,Africa,False
+1518,Night Market - Kumasi,Market,Kumasi,Ghana,Africa,False
+1519,Grand Mosque - Kumasi,Temple,Kumasi,Ghana,Africa,False
+1520,Local Bazaar - Kumasi,Market,Kumasi,Ghana,Africa,False
+1521,Crystal Bay - Kumasi,Beach,Kumasi,Ghana,Africa,False
+1522,National Park - Accra,Park,Accra,Ghana,Africa,False
+1523,Crystal Bay - Accra,Beach,Accra,Ghana,Africa,False
+1524,Farmers' Market - Accra,Market,Accra,Ghana,Africa,False
+1525,Cultural Heritage Center - Accra,Museum,Accra,Ghana,Africa,False
+1526,Eco Park - Ilorin,Park,Ilorin,NIGERIA,Africa,False
+1527,Flea Market - Ilorin,Market,Ilorin,NIGERIA,Africa,False
+1528,History Museum - Ilorin,Museum,Ilorin,NIGERIA,Africa,False
+1529,Farmers' Market - Ilorin,Market,Ilorin,NIGERIA,Africa,False
+1530,Cathedral - Port Harcourt,Temple,Port Harcourt,NIGERIA,Africa,False
+1531,Science Museum - Port Harcourt,Museum,Port Harcourt,NIGERIA,Africa,False
+1532,Flea Market - Port Harcourt,Market,Port Harcourt,NIGERIA,Africa,False
+1533,Art Gallery - Port Harcourt,Museum,Port Harcourt,NIGERIA,Africa,False
+1534,Night Market - Lagos,Market,Lagos,NIGERIA,Africa,False
+1535,Eco Park - Lagos,Park,Lagos,NIGERIA,Africa,False
+1536,Crystal Bay - Lagos,Beach,Lagos,NIGERIA,Africa,False
+1537,Night Market - Lagos,Market,Lagos,NIGERIA,Africa,False
+1538,National Park - Saly,Park,Saly,Senegal,Africa,False
+1539,Local Bazaar - Saly,Market,Saly,Senegal,Africa,False
+1540,Ancient Temple - Saly,Temple,Saly,Senegal,Africa,False
+1541,Wildlife Reserve - Saly,Park,Saly,Senegal,Africa,False
+1542,Paradise Beach - Dakar,Beach,Dakar,Senegal,Africa,False
+1543,Local Bazaar - Dakar,Market,Dakar,Senegal,Africa,False
+1544,Cathedral - Dakar,Temple,Dakar,Senegal,Africa,False
+1545,Sacred Shrine - Dakar,Temple,Dakar,Senegal,Africa,False
+1546,Local Bazaar - Antigua and Barbuda,Market,Antigua and Barbuda,Antigua and Barbuda,America,False
+1547,Botanical Garden - Antigua and Barbuda,Park,Antigua and Barbuda,Antigua and Barbuda,America,False
+1548,Local Bazaar - Antigua and Barbuda,Market,Antigua and Barbuda,Antigua and Barbuda,America,False
+1549,Wildlife Reserve - Antigua and Barbuda,Park,Antigua and Barbuda,Antigua and Barbuda,America,False
+1550,Night Market - New Providence Island,Market,New Providence Island,Bahamas,America,False
+1551,Grand Mosque - New Providence Island,Temple,New Providence Island,Bahamas,America,False
+1552,Night Market - New Providence Island,Market,New Providence Island,Bahamas,America,False
+1553,Crystal Bay - New Providence Island,Beach,New Providence Island,Bahamas,America,False
+1554,Cultural Heritage Center - Nassau,Museum,Nassau,Bahamas,America,False
+1555,Cathedral - Nassau,Temple,Nassau,Bahamas,America,False
+1556,Eco Park - Nassau,Park,Nassau,Bahamas,America,False
+1557,Grand Mosque - Nassau,Temple,Nassau,Bahamas,America,False
+1558,Wildlife Reserve - Saint Philip Parish,Park,Saint Philip Parish,Barbados,America,False
+1559,Local Bazaar - Saint Philip Parish,Market,Saint Philip Parish,Barbados,America,False
+1560,Science Museum - Saint Philip Parish,Museum,Saint Philip Parish,Barbados,America,False
+1561,Golden Sand Beach - Saint Philip Parish,Beach,Saint Philip Parish,Barbados,America,False
+1562,Cathedral - Bridgetown,Temple,Bridgetown,Barbados,America,False
+1563,Eco Park - Bridgetown,Park,Bridgetown,Barbados,America,False
+1564,National Park - Bridgetown,Park,Bridgetown,Barbados,America,False
+1565,Art Gallery - Bridgetown,Museum,Bridgetown,Barbados,America,False
+1566,History Museum - Cayman Island,Museum,Cayman Island,Cayman Island,America,False
+1567,Botanical Garden - Cayman Island,Park,Cayman Island,Cayman Island,America,False
+1568,Science Museum - Cayman Island,Museum,Cayman Island,Cayman Island,America,False
+1569,Art Gallery - Cayman Island,Museum,Cayman Island,Cayman Island,America,False
+1570,Science Museum - Havana,Museum,Havana,Cuba,America,False
+1571,Farmers' Market - Havana,Market,Havana,Cuba,America,False
+1572,Local Bazaar - Havana,Market,Havana,Cuba,America,False
+1573,Art Gallery - Havana,Museum,Havana,Cuba,America,False
+1574,Eco Park - CuraÃ§ao,Park,CuraÃ§ao,Curacao,America,False
+1575,Local Bazaar - CuraÃ§ao,Market,CuraÃ§ao,Curacao,America,False
+1576,Cathedral - CuraÃ§ao,Temple,CuraÃ§ao,Curacao,America,False
+1577,Cultural Heritage Center - CuraÃ§ao,Museum,CuraÃ§ao,Curacao,America,False
+1578,Cathedral - Curacao,Temple,Curacao,Curacao,America,False
+1579,Science Museum - Curacao,Museum,Curacao,Curacao,America,False
+1580,History Museum - Curacao,Museum,Curacao,Curacao,America,False
+1581,Cathedral - Curacao,Temple,Curacao,Curacao,America,False
+1582,Sacred Shrine - Willemstad,Temple,Willemstad,Curacao,America,False
+1583,Flea Market - Willemstad,Market,Willemstad,Curacao,America,False
+1584,Botanical Garden - Willemstad,Park,Willemstad,Curacao,America,False
+1585,Local Bazaar - Willemstad,Market,Willemstad,Curacao,America,False
+1586,Science Museum - Dominican Republic,Museum,Dominican Republic,Dominican Republic,America,False
+1587,Ancient Temple - Dominican Republic,Temple,Dominican Republic,Dominican Republic,America,False
+1588,Grand Mosque - Dominican Republic,Temple,Dominican Republic,Dominican Republic,America,False
+1589,National Park - Dominican Republic,Park,Dominican Republic,Dominican Republic,America,False
+1590,Flea Market - Punta Cana,Market,Punta Cana,Dominican Republic,America,False
+1591,Paradise Beach - Punta Cana,Beach,Punta Cana,Dominican Republic,America,False
+1592,Golden Sand Beach - Punta Cana,Beach,Punta Cana,Dominican Republic,America,False
+1593,Flea Market - Punta Cana,Market,Punta Cana,Dominican Republic,America,False
+1594,Cathedral - Santo Domingo,Temple,Santo Domingo,Dominican Republic,America,False
+1595,Botanical Garden - Santo Domingo,Park,Santo Domingo,Dominican Republic,America,False
+1596,Ancient Temple - Santo Domingo,Temple,Santo Domingo,Dominican Republic,America,False
+1597,Art Gallery - Santo Domingo,Museum,Santo Domingo,Dominican Republic,America,False
+1598,Farmers' Market - George Town,Market,George Town,Grand Cayman,America,False
+1599,National Park - George Town,Park,George Town,Grand Cayman,America,False
+1600,Flea Market - George Town,Market,George Town,Grand Cayman,America,False
+1601,Farmers' Market - George Town,Market,George Town,Grand Cayman,America,False
+1602,Farmers' Market - Grand Cayman,Market,Grand Cayman,Grand Cayman,America,False
+1603,Sunset Cove - Grand Cayman,Beach,Grand Cayman,Grand Cayman,America,False
+1604,Paradise Beach - Grand Cayman,Beach,Grand Cayman,Grand Cayman,America,False
+1605,History Museum - Grand Cayman,Museum,Grand Cayman,Grand Cayman,America,False
+1606,Crystal Bay - Seven Mile Beach,Beach,Seven Mile Beach,Grand Cayman,America,False
+1607,National Park - Seven Mile Beach,Park,Seven Mile Beach,Grand Cayman,America,False
+1608,Paradise Beach - Seven Mile Beach,Beach,Seven Mile Beach,Grand Cayman,America,False
+1609,Night Market - Seven Mile Beach,Market,Seven Mile Beach,Grand Cayman,America,False
+1610,Sunset Cove - Kingston,Beach,Kingston,Jamaica,America,False
+1611,Art Gallery - Kingston,Museum,Kingston,Jamaica,America,False
+1612,Sacred Shrine - Kingston,Temple,Kingston,Jamaica,America,False
+1613,Art Gallery - Kingston,Museum,Kingston,Jamaica,America,False
+1614,Cathedral - Bluefields,Temple,Bluefields,Jamaica,America,False
+1615,Grand Mosque - Bluefields,Temple,Bluefields,Jamaica,America,False
+1616,Local Bazaar - Bluefields,Market,Bluefields,Jamaica,America,False
+1617,Crystal Bay - Bluefields,Beach,Bluefields,Jamaica,America,False
+1618,Crystal Bay - Puerto Rico,Beach,Puerto Rico,Puerto Rico,America,False
+1619,Night Market - Puerto Rico,Market,Puerto Rico,Puerto Rico,America,False
+1620,Crystal Bay - Puerto Rico,Beach,Puerto Rico,Puerto Rico,America,False
+1621,Botanical Garden - Puerto Rico,Park,Puerto Rico,Puerto Rico,America,False
+1622,Sacred Shrine - San Juan,Temple,San Juan,Puerto Rico,America,False
+1623,Crystal Bay - San Juan,Beach,San Juan,Puerto Rico,America,False
+1624,Cultural Heritage Center - San Juan,Museum,San Juan,Puerto Rico,America,False
+1625,Farmers' Market - San Juan,Market,San Juan,Puerto Rico,America,False
+1626,Art Gallery - Carolina,Museum,Carolina,Puerto Rico,America,False
+1627,National Park - Carolina,Park,Carolina,Puerto Rico,America,False
+1628,Wildlife Reserve - Carolina,Park,Carolina,Puerto Rico,America,False
+1629,Sacred Shrine - Carolina,Temple,Carolina,Puerto Rico,America,False
+1630,History Museum - Philipsburg,Museum,Philipsburg,St Martin / St Maarten,America,False
+1631,Golden Sand Beach - Philipsburg,Beach,Philipsburg,St Martin / St Maarten,America,False
+1632,History Museum - Philipsburg,Museum,Philipsburg,St Martin / St Maarten,America,False
+1633,Wildlife Reserve - Philipsburg,Park,Philipsburg,St Martin / St Maarten,America,False
+1634,Cultural Heritage Center - St Martin / St Maarten,Museum,St Martin / St Maarten,St Martin / St Maarten,America,False
+1635,Cathedral - St Martin / St Maarten,Temple,St Martin / St Maarten,St Martin / St Maarten,America,False
+1636,Sacred Shrine - St Martin / St Maarten,Temple,St Martin / St Maarten,St Martin / St Maarten,America,False
+1637,Local Bazaar - St Martin / St Maarten,Market,St Martin / St Maarten,St Martin / St Maarten,America,False
+1638,Grand Mosque - Maho,Temple,Maho,St Martin / St Maarten,America,False
+1639,Farmers' Market - Maho,Market,Maho,St Martin / St Maarten,America,False
+1640,Science Museum - Maho,Museum,Maho,St Martin / St Maarten,America,False
+1641,Sunset Cove - Maho,Beach,Maho,St Martin / St Maarten,America,False
+1642,Night Market - Port of Spain,Market,Port of Spain,Trinidad and Tobago,America,False
+1643,History Museum - Port of Spain,Museum,Port of Spain,Trinidad and Tobago,America,False
+1644,Flea Market - Port of Spain,Market,Port of Spain,Trinidad and Tobago,America,False
+1645,Cathedral - Port of Spain,Temple,Port of Spain,Trinidad and Tobago,America,False
+1646,Cultural Heritage Center - TRINIDAD AND TOBAGO,Museum,TRINIDAD AND TOBAGO,Trinidad and Tobago,America,False
+1647,Sacred Shrine - TRINIDAD AND TOBAGO,Temple,TRINIDAD AND TOBAGO,Trinidad and Tobago,America,False
+1648,Local Bazaar - TRINIDAD AND TOBAGO,Market,TRINIDAD AND TOBAGO,Trinidad and Tobago,America,False
+1649,Farmers' Market - TRINIDAD AND TOBAGO,Market,TRINIDAD AND TOBAGO,Trinidad and Tobago,America,False
+1650,Ancient Temple - Diego Martin,Temple,Diego Martin,Trinidad and Tobago,America,False
+1651,Wildlife Reserve - Diego Martin,Park,Diego Martin,Trinidad and Tobago,America,False
+1652,Ancient Temple - Diego Martin,Temple,Diego Martin,Trinidad and Tobago,America,False
+1653,History Museum - Diego Martin,Museum,Diego Martin,Trinidad and Tobago,America,False
+1654,Paradise Beach - The Bight Settlement,Beach,The Bight Settlement,Turks and Caicos Islands,America,False
+1655,History Museum - The Bight Settlement,Museum,The Bight Settlement,Turks and Caicos Islands,America,False
+1656,Paradise Beach - The Bight Settlement,Beach,The Bight Settlement,Turks and Caicos Islands,America,False
+1657,Paradise Beach - The Bight Settlement,Beach,The Bight Settlement,Turks and Caicos Islands,America,False
+1658,Science Museum - Providenciales,Museum,Providenciales,Turks and Caicos Islands,America,False
+1659,Cathedral - Providenciales,Temple,Providenciales,Turks and Caicos Islands,America,False
+1660,Night Market - Providenciales,Market,Providenciales,Turks and Caicos Islands,America,False
+1661,Golden Sand Beach - Providenciales,Beach,Providenciales,Turks and Caicos Islands,America,False
+1662,Paradise Beach - Caye Caulker,Beach,Caye Caulker,Belize,America,False
+1663,Ancient Temple - Caye Caulker,Temple,Caye Caulker,Belize,America,False
+1664,Local Bazaar - Caye Caulker,Market,Caye Caulker,Belize,America,False
+1665,Night Market - Caye Caulker,Market,Caye Caulker,Belize,America,False
+1666,Paradise Beach - San Ignacio,Beach,San Ignacio,Belize,America,False
+1667,Cultural Heritage Center - San Ignacio,Museum,San Ignacio,Belize,America,False
+1668,Wildlife Reserve - San Ignacio,Park,San Ignacio,Belize,America,False
+1669,Sacred Shrine - San Ignacio,Temple,San Ignacio,Belize,America,False
+1670,Botanical Garden - belize,Park,belize,Belize,America,False
+1671,Cathedral - belize,Temple,belize,Belize,America,False
+1672,Science Museum - belize,Museum,belize,Belize,America,False
+1673,Golden Sand Beach - belize,Beach,belize,Belize,America,False
+1674,Grand Mosque - Manuel Antonio,Temple,Manuel Antonio,Costa Rica,America,False
+1675,History Museum - Manuel Antonio,Museum,Manuel Antonio,Costa Rica,America,False
+1676,Wildlife Reserve - Manuel Antonio,Park,Manuel Antonio,Costa Rica,America,False
+1677,National Park - Manuel Antonio,Park,Manuel Antonio,Costa Rica,America,False
+1678,Grand Mosque - Playa Samara,Temple,Playa Samara,Costa Rica,America,False
+1679,Wildlife Reserve - Playa Samara,Park,Playa Samara,Costa Rica,America,False
+1680,History Museum - Playa Samara,Museum,Playa Samara,Costa Rica,America,False
+1681,Paradise Beach - Playa Samara,Beach,Playa Samara,Costa Rica,America,False
+1682,Art Gallery - Arenal Volcano National Park,Museum,Arenal Volcano National Park,Costa Rica,America,False
+1683,Eco Park - Arenal Volcano National Park,Park,Arenal Volcano National Park,Costa Rica,America,False
+1684,Farmers' Market - Arenal Volcano National Park,Market,Arenal Volcano National Park,Costa Rica,America,False
+1685,Science Museum - Arenal Volcano National Park,Museum,Arenal Volcano National Park,Costa Rica,America,False
+1686,Flea Market - El Remate,Market,El Remate,Guatemala,America,False
+1687,Night Market - El Remate,Market,El Remate,Guatemala,America,False
+1688,Local Bazaar - El Remate,Market,El Remate,Guatemala,America,False
+1689,Local Bazaar - El Remate,Market,El Remate,Guatemala,America,False
+1690,History Museum - San Pedro La Laguna,Museum,San Pedro La Laguna,Guatemala,America,False
+1691,Paradise Beach - San Pedro La Laguna,Beach,San Pedro La Laguna,Guatemala,America,False
+1692,Flea Market - San Pedro La Laguna,Market,San Pedro La Laguna,Guatemala,America,False
+1693,Paradise Beach - San Pedro La Laguna,Beach,San Pedro La Laguna,Guatemala,America,False
+1694,Crystal Bay - Guatemala,Beach,Guatemala,Guatemala,America,False
+1695,Farmers' Market - Guatemala,Market,Guatemala,Guatemala,America,False
+1696,Ancient Temple - Guatemala,Temple,Guatemala,Guatemala,America,False
+1697,Science Museum - Guatemala,Museum,Guatemala,Guatemala,America,False
+1698,Sacred Shrine - Roatan,Temple,Roatan,Honduras,America,False
+1699,Eco Park - Roatan,Park,Roatan,Honduras,America,False
+1700,National Park - Roatan,Park,Roatan,Honduras,America,False
+1701,Grand Mosque - Roatan,Temple,Roatan,Honduras,America,False
+1702,Flea Market - goprohonduras,Market,goprohonduras,Honduras,America,False
+1703,Eco Park - goprohonduras,Park,goprohonduras,Honduras,America,False
+1704,Eco Park - goprohonduras,Park,goprohonduras,Honduras,America,False
+1705,Cultural Heritage Center - goprohonduras,Museum,goprohonduras,Honduras,America,False
+1706,Flea Market - Leon,Market,Leon,Nicaragua,America,False
+1707,Cathedral - Leon,Temple,Leon,Nicaragua,America,False
+1708,Eco Park - Leon,Park,Leon,Nicaragua,America,False
+1709,Sacred Shrine - Leon,Temple,Leon,Nicaragua,America,False
+1710,Sacred Shrine - San Juan del Sur,Temple,San Juan del Sur,Nicaragua,America,False
+1711,Golden Sand Beach - San Juan del Sur,Beach,San Juan del Sur,Nicaragua,America,False
+1712,Paradise Beach - San Juan del Sur,Beach,San Juan del Sur,Nicaragua,America,False
+1713,Science Museum - San Juan del Sur,Museum,San Juan del Sur,Nicaragua,America,False
+1714,Cultural Heritage Center - Granada,Museum,Granada,Nicaragua,America,False
+1715,Eco Park - Granada,Park,Granada,Nicaragua,America,False
+1716,Golden Sand Beach - Granada,Beach,Granada,Nicaragua,America,False
+1717,Wildlife Reserve - Granada,Park,Granada,Nicaragua,America,False
+1718,History Museum - Colon,Museum,Colon,Panama,America,False
+1719,Golden Sand Beach - Colon,Beach,Colon,Panama,America,False
+1720,Paradise Beach - Colon,Beach,Colon,Panama,America,False
+1721,Botanical Garden - Colon,Park,Colon,Panama,America,False
+1722,History Museum - Penonome,Museum,Penonome,Panama,America,False
+1723,Ancient Temple - Penonome,Temple,Penonome,Panama,America,False
+1724,National Park - Penonome,Park,Penonome,Panama,America,False
+1725,Crystal Bay - Penonome,Beach,Penonome,Panama,America,False
+1726,Sacred Shrine - Panama,Temple,Panama,Panama,America,False
+1727,Flea Market - Panama,Market,Panama,Panama,America,False
+1728,Flea Market - Panama,Market,Panama,Panama,America,False
+1729,Cultural Heritage Center - Panama,Museum,Panama,Panama,America,False
+1730,Cultural Heritage Center - Antigonish,Museum,Antigonish,Canada,America,False
+1731,Grand Mosque - Antigonish,Temple,Antigonish,Canada,America,False
+1732,Sacred Shrine - Antigonish,Temple,Antigonish,Canada,America,False
+1733,Golden Sand Beach - Antigonish,Beach,Antigonish,Canada,America,False
+1734,Art Gallery - Trail,Museum,Trail,Canada,America,False
+1735,Sacred Shrine - Trail,Temple,Trail,Canada,America,False
+1736,Cathedral - Trail,Temple,Trail,Canada,America,False
+1737,History Museum - Trail,Museum,Trail,Canada,America,False
+1738,Cathedral - MontrÃ©al,Temple,MontrÃ©al,Canada,America,False
+1739,Golden Sand Beach - MontrÃ©al,Beach,MontrÃ©al,Canada,America,False
+1740,National Park - MontrÃ©al,Park,MontrÃ©al,Canada,America,False
+1741,Golden Sand Beach - MontrÃ©al,Beach,MontrÃ©al,Canada,America,False
+1742,Eco Park - Greenland,Park,Greenland,Greenland,America,False
+1743,Paradise Beach - Greenland,Beach,Greenland,Greenland,America,False
+1744,Botanical Garden - Greenland,Park,Greenland,Greenland,America,False
+1745,National Park - Greenland,Park,Greenland,Greenland,America,False
+1746,National Park - Ixtapa-Zihuatanejo-Guerrero,Park,Ixtapa-Zihuatanejo-Guerrero,Mexico,America,False
+1747,Cathedral - Ixtapa-Zihuatanejo-Guerrero,Temple,Ixtapa-Zihuatanejo-Guerrero,Mexico,America,False
+1748,Flea Market - Ixtapa-Zihuatanejo-Guerrero,Market,Ixtapa-Zihuatanejo-Guerrero,Mexico,America,False
+1749,Cathedral - Ixtapa-Zihuatanejo-Guerrero,Temple,Ixtapa-Zihuatanejo-Guerrero,Mexico,America,False
+1750,Grand Mosque - Tuxtla Gutierrez,Temple,Tuxtla Gutierrez,Mexico,America,False
+1751,Art Gallery - Tuxtla Gutierrez,Museum,Tuxtla Gutierrez,Mexico,America,False
+1752,Ancient Temple - Tuxtla Gutierrez,Temple,Tuxtla Gutierrez,Mexico,America,False
+1753,Botanical Garden - Tuxtla Gutierrez,Park,Tuxtla Gutierrez,Mexico,America,False
+1754,Paradise Beach - Tulum,Beach,Tulum,Mexico,America,False
+1755,Ancient Temple - Tulum,Temple,Tulum,Mexico,America,False
+1756,History Museum - Tulum,Museum,Tulum,Mexico,America,False
+1757,Sacred Shrine - Tulum,Temple,Tulum,Mexico,America,False
+1758,Night Market - Incline Village,Market,Incline Village,United States,America,False
+1759,Art Gallery - Incline Village,Museum,Incline Village,United States,America,False
+1760,Crystal Bay - Incline Village,Beach,Incline Village,United States,America,False
+1761,Science Museum - Incline Village,Museum,Incline Village,United States,America,False
+1762,Local Bazaar - Safety Harbor,Market,Safety Harbor,United States,America,False
+1763,History Museum - Safety Harbor,Museum,Safety Harbor,United States,America,False
+1764,National Park - Safety Harbor,Park,Safety Harbor,United States,America,False
+1765,Science Museum - Safety Harbor,Museum,Safety Harbor,United States,America,False
+1766,Sacred Shrine - Evansville,Temple,Evansville,United States,America,False
+1767,Wildlife Reserve - Evansville,Park,Evansville,United States,America,False
+1768,Art Gallery - Evansville,Museum,Evansville,United States,America,False
+1769,Golden Sand Beach - Evansville,Beach,Evansville,United States,America,False
+1770,Cathedral - San Carlos de Bariloche,Temple,San Carlos de Bariloche,Argentina,America,False
+1771,Cathedral - San Carlos de Bariloche,Temple,San Carlos de Bariloche,Argentina,America,False
+1772,Eco Park - San Carlos de Bariloche,Park,San Carlos de Bariloche,Argentina,America,False
+1773,Wildlife Reserve - San Carlos de Bariloche,Park,San Carlos de Bariloche,Argentina,America,False
+1774,Sacred Shrine - Province of Cordoba,Temple,Province of Cordoba,Argentina,America,False
+1775,Eco Park - Province of Cordoba,Park,Province of Cordoba,Argentina,America,False
+1776,Local Bazaar - Province of Cordoba,Market,Province of Cordoba,Argentina,America,False
+1777,Sacred Shrine - Province of Cordoba,Temple,Province of Cordoba,Argentina,America,False
+1778,Wildlife Reserve - Argentina,Park,Argentina,Argentina,America,False
+1779,Wildlife Reserve - Argentina,Park,Argentina,Argentina,America,False
+1780,Flea Market - Argentina,Market,Argentina,Argentina,America,False
+1781,Crystal Bay - Argentina,Beach,Argentina,Argentina,America,False
+1782,Local Bazaar - Cochabamba,Market,Cochabamba,Bolivia,America,False
+1783,Grand Mosque - Cochabamba,Temple,Cochabamba,Bolivia,America,False
+1784,Botanical Garden - Cochabamba,Park,Cochabamba,Bolivia,America,False
+1785,Wildlife Reserve - Cochabamba,Park,Cochabamba,Bolivia,America,False
+1786,Flea Market - La Paz,Market,La Paz,Bolivia,America,False
+1787,Botanical Garden - La Paz,Park,La Paz,Bolivia,America,False
+1788,Ancient Temple - La Paz,Temple,La Paz,Bolivia,America,False
+1789,Art Gallery - La Paz,Museum,La Paz,Bolivia,America,False
+1790,Ancient Temple - Santa Cruz,Temple,Santa Cruz,Bolivia,America,False
+1791,Botanical Garden - Santa Cruz,Park,Santa Cruz,Bolivia,America,False
+1792,Farmers' Market - Santa Cruz,Market,Santa Cruz,Bolivia,America,False
+1793,Botanical Garden - Santa Cruz,Park,Santa Cruz,Bolivia,America,False
+1794,Cathedral - Jericoacoara,Temple,Jericoacoara,Brazil,America,False
+1795,National Park - Jericoacoara,Park,Jericoacoara,Brazil,America,False
+1796,Golden Sand Beach - Jericoacoara,Beach,Jericoacoara,Brazil,America,False
+1797,Sacred Shrine - Jericoacoara,Temple,Jericoacoara,Brazil,America,False
+1798,Botanical Garden - State of Rio de Janeiro,Park,State of Rio de Janeiro,Brazil,America,False
+1799,Ancient Temple - State of Rio de Janeiro,Temple,State of Rio de Janeiro,Brazil,America,False
+1800,Paradise Beach - State of Rio de Janeiro,Beach,State of Rio de Janeiro,Brazil,America,False
+1801,Science Museum - State of Rio de Janeiro,Museum,State of Rio de Janeiro,Brazil,America,False
+1802,Golden Sand Beach - Sorocaba,Beach,Sorocaba,Brazil,America,False
+1803,Night Market - Sorocaba,Market,Sorocaba,Brazil,America,False
+1804,Botanical Garden - Sorocaba,Park,Sorocaba,Brazil,America,False
+1805,Grand Mosque - Sorocaba,Temple,Sorocaba,Brazil,America,False
+1806,Night Market - Valparaiso,Market,Valparaiso,Chile,America,False
+1807,Local Bazaar - Valparaiso,Market,Valparaiso,Chile,America,False
+1808,Wildlife Reserve - Valparaiso,Park,Valparaiso,Chile,America,False
+1809,Science Museum - Valparaiso,Museum,Valparaiso,Chile,America,False
+1810,Cathedral - Valdivia,Temple,Valdivia,Chile,America,False
+1811,Cathedral - Valdivia,Temple,Valdivia,Chile,America,False
+1812,Golden Sand Beach - Valdivia,Beach,Valdivia,Chile,America,False
+1813,Eco Park - Valdivia,Park,Valdivia,Chile,America,False
+1814,Night Market - Chile,Market,Chile,Chile,America,False
+1815,Cathedral - Chile,Temple,Chile,Chile,America,False
+1816,Eco Park - Chile,Park,Chile,Chile,America,False
+1817,Farmers' Market - Chile,Market,Chile,Chile,America,False
+1818,Grand Mosque - Cali,Temple,Cali,Colombia,America,False
+1819,Paradise Beach - Cali,Beach,Cali,Colombia,America,False
+1820,Sunset Cove - Cali,Beach,Cali,Colombia,America,False
+1821,Ancient Temple - Cali,Temple,Cali,Colombia,America,False
+1822,Science Museum - Popayan,Museum,Popayan,Colombia,America,False
+1823,Golden Sand Beach - Popayan,Beach,Popayan,Colombia,America,False
+1824,Paradise Beach - Popayan,Beach,Popayan,Colombia,America,False
+1825,Cultural Heritage Center - Popayan,Museum,Popayan,Colombia,America,False
+1826,Crystal Bay - Bogota,Beach,Bogota,Colombia,America,False
+1827,Ancient Temple - Bogota,Temple,Bogota,Colombia,America,False
+1828,Crystal Bay - Bogota,Beach,Bogota,Colombia,America,False
+1829,Science Museum - Bogota,Museum,Bogota,Colombia,America,False
+1830,Night Market - Cuenca,Market,Cuenca,Ecuador,America,False
+1831,Farmers' Market - Cuenca,Market,Cuenca,Ecuador,America,False
+1832,Local Bazaar - Cuenca,Market,Cuenca,Ecuador,America,False
+1833,Sacred Shrine - Cuenca,Temple,Cuenca,Ecuador,America,False
+1834,Sacred Shrine - Guayaquil,Temple,Guayaquil,Ecuador,America,False
+1835,Science Museum - Guayaquil,Museum,Guayaquil,Ecuador,America,False
+1836,National Park - Guayaquil,Park,Guayaquil,Ecuador,America,False
+1837,Golden Sand Beach - Guayaquil,Beach,Guayaquil,Ecuador,America,False
+1838,Night Market - Tena,Market,Tena,Ecuador,America,False
+1839,Grand Mosque - Tena,Temple,Tena,Ecuador,America,False
+1840,Eco Park - Tena,Park,Tena,Ecuador,America,False
+1841,Golden Sand Beach - Tena,Beach,Tena,Ecuador,America,False
+1842,Botanical Garden - Cusco,Park,Cusco,Peru,America,False
+1843,Farmers' Market - Cusco,Market,Cusco,Peru,America,False
+1844,Night Market - Cusco,Market,Cusco,Peru,America,False
+1845,Crystal Bay - Cusco,Beach,Cusco,Peru,America,False
+1846,Flea Market - Santa Lucia,Market,Santa Lucia,Peru,America,False
+1847,Ancient Temple - Santa Lucia,Temple,Santa Lucia,Peru,America,False
+1848,Wildlife Reserve - Santa Lucia,Park,Santa Lucia,Peru,America,False
+1849,Farmers' Market - Santa Lucia,Market,Santa Lucia,Peru,America,False
+1850,Flea Market - Aguas Calientes,Market,Aguas Calientes,Peru,America,False
+1851,Wildlife Reserve - Aguas Calientes,Park,Aguas Calientes,Peru,America,False
+1852,Sunset Cove - Aguas Calientes,Beach,Aguas Calientes,Peru,America,False
+1853,Art Gallery - Aguas Calientes,Museum,Aguas Calientes,Peru,America,False
+1854,Flea Market - Paramaribo,Market,Paramaribo,Suriname,America,False
+1855,Grand Mosque - Paramaribo,Temple,Paramaribo,Suriname,America,False
+1856,Paradise Beach - Paramaribo,Beach,Paramaribo,Suriname,America,False
+1857,Botanical Garden - Paramaribo,Park,Paramaribo,Suriname,America,False
+1858,Wildlife Reserve - Punta del Este,Park,Punta del Este,Uruguay,America,False
+1859,Ancient Temple - Punta del Este,Temple,Punta del Este,Uruguay,America,False
+1860,History Museum - Punta del Este,Museum,Punta del Este,Uruguay,America,False
+1861,Art Gallery - Punta del Este,Museum,Punta del Este,Uruguay,America,False
+1862,Farmers' Market - Montevideo,Market,Montevideo,Uruguay,America,False
+1863,Ancient Temple - Montevideo,Temple,Montevideo,Uruguay,America,False
+1864,Grand Mosque - Montevideo,Temple,Montevideo,Uruguay,America,False
+1865,History Museum - Montevideo,Museum,Montevideo,Uruguay,America,False
+1866,Ancient Temple - Caracas,Temple,Caracas,Venezuela,America,False
+1867,Sacred Shrine - Caracas,Temple,Caracas,Venezuela,America,False
+1868,History Museum - Caracas,Museum,Caracas,Venezuela,America,False
+1869,Botanical Garden - Caracas,Park,Caracas,Venezuela,America,False
+1874,Crystal Bay - Yerevan,Beach,Yerevan,Armenia,Asia,False
+1875,Botanical Garden - Yerevan,Park,Yerevan,Armenia,Asia,False
+1876,Flea Market - Yerevan,Market,Yerevan,Armenia,Asia,False
+1877,Cathedral - Yerevan,Temple,Yerevan,Armenia,Asia,False
+1878,National Park - Aktau,Park,Aktau,Kazakhstan,Asia,False
+1879,Local Bazaar - Aktau,Market,Aktau,Kazakhstan,Asia,False
+1880,Botanical Garden - Aktau,Park,Aktau,Kazakhstan,Asia,False
+1881,Ancient Temple - Aktau,Temple,Aktau,Kazakhstan,Asia,False
+1882,Science Museum - Almaty,Museum,Almaty,Kazakhstan,Asia,False
+1883,Paradise Beach - Almaty,Beach,Almaty,Kazakhstan,Asia,False
+1884,Crystal Bay - Almaty,Beach,Almaty,Kazakhstan,Asia,False
+1885,Grand Mosque - Almaty,Temple,Almaty,Kazakhstan,Asia,False
+1886,Botanical Garden - Kaztsik,Park,Kaztsik,Kazakhstan,Asia,False
+1887,Farmers' Market - Kaztsik,Market,Kaztsik,Kazakhstan,Asia,False
+1888,Sunset Cove - Kaztsik,Beach,Kaztsik,Kazakhstan,Asia,False
+1889,Ancient Temple - Kaztsik,Temple,Kaztsik,Kazakhstan,Asia,False
+1890,Sacred Shrine - Bishkek,Temple,Bishkek,Kyrgyzstan,Asia,False
+1891,Golden Sand Beach - Bishkek,Beach,Bishkek,Kyrgyzstan,Asia,False
+1892,Science Museum - Bishkek,Museum,Bishkek,Kyrgyzstan,Asia,False
+1893,Cathedral - Bishkek,Temple,Bishkek,Kyrgyzstan,Asia,False
+1894,Grand Mosque - Ulaanbaatar,Temple,Ulaanbaatar,Mongolia,Asia,False
+1895,Grand Mosque - Ulaanbaatar,Temple,Ulaanbaatar,Mongolia,Asia,False
+1896,Cathedral - Ulaanbaatar,Temple,Ulaanbaatar,Mongolia,Asia,False
+1897,Night Market - Ulaanbaatar,Market,Ulaanbaatar,Mongolia,Asia,False
+1898,History Museum - Mongolia,Museum,Mongolia,Mongolia,Asia,False
+1899,Sacred Shrine - Mongolia,Temple,Mongolia,Mongolia,Asia,False
+1900,History Museum - Mongolia,Museum,Mongolia,Mongolia,Asia,False
+1901,Crystal Bay - Mongolia,Beach,Mongolia,Mongolia,Asia,False
+1902,Wildlife Reserve - Ashgabat,Park,Ashgabat,Turkmenistan,Asia,False
+1903,Sunset Cove - Ashgabat,Beach,Ashgabat,Turkmenistan,Asia,False
+1904,Ancient Temple - Ashgabat,Temple,Ashgabat,Turkmenistan,Asia,False
+1905,Flea Market - Ashgabat,Market,Ashgabat,Turkmenistan,Asia,False
+1906,Paradise Beach - Tavaksay,Beach,Tavaksay,Uzbekistan,Asia,False
+1907,Botanical Garden - Tavaksay,Park,Tavaksay,Uzbekistan,Asia,False
+1908,Grand Mosque - Tavaksay,Temple,Tavaksay,Uzbekistan,Asia,False
+1909,Sunset Cove - Tavaksay,Beach,Tavaksay,Uzbekistan,Asia,False
+1910,Night Market - Beijing,Market,Beijing,China,Asia,False
+1911,Local Bazaar - Beijing,Market,Beijing,China,Asia,False
+1912,Crystal Bay - Beijing,Beach,Beijing,China,Asia,False
+1913,Wildlife Reserve - Beijing,Park,Beijing,China,Asia,False
+1914,History Museum - China,Museum,China,China,Asia,False
+1915,Local Bazaar - China,Market,China,China,Asia,False
+1916,Cathedral - China,Temple,China,China,Asia,False
+1917,Science Museum - China,Museum,China,China,Asia,False
+1918,Flea Market - Sanya,Market,Sanya,China,Asia,False
+1919,Flea Market - Sanya,Market,Sanya,China,Asia,False
+1920,Sunset Cove - Sanya,Beach,Sanya,China,Asia,False
+1921,Sunset Cove - Sanya,Beach,Sanya,China,Asia,False
+1922,Flea Market - Hongkong,Market,Hongkong,Hong Kong,Asia,False
+1923,Paradise Beach - Hongkong,Beach,Hongkong,Hong Kong,Asia,False
+1924,National Park - Hongkong,Park,Hongkong,Hong Kong,Asia,False
+1925,Ancient Temple - Hongkong,Temple,Hongkong,Hong Kong,Asia,False
+1926,Cathedral - Wan Chai,Temple,Wan Chai,Hong Kong,Asia,False
+1927,Cathedral - Wan Chai,Temple,Wan Chai,Hong Kong,Asia,False
+1928,Science Museum - Wan Chai,Museum,Wan Chai,Hong Kong,Asia,False
+1929,Ancient Temple - Wan Chai,Temple,Wan Chai,Hong Kong,Asia,False
+1930,Science Museum - Sai Kung N.T.,Museum,Sai Kung N.T.,Hong Kong,Asia,False
+1931,Local Bazaar - Sai Kung N.T.,Market,Sai Kung N.T.,Hong Kong,Asia,False
+1932,Science Museum - Sai Kung N.T.,Museum,Sai Kung N.T.,Hong Kong,Asia,False
+1933,Local Bazaar - Sai Kung N.T.,Market,Sai Kung N.T.,Hong Kong,Asia,False
+1934,Art Gallery - Maniwa,Museum,Maniwa,Japan,Asia,False
+1935,Wildlife Reserve - Maniwa,Park,Maniwa,Japan,Asia,False
+1936,Cultural Heritage Center - Maniwa,Museum,Maniwa,Japan,Asia,False
+1937,Flea Market - Maniwa,Market,Maniwa,Japan,Asia,False
+1938,Wildlife Reserve - Iwakuni,Park,Iwakuni,Japan,Asia,False
+1939,Golden Sand Beach - Iwakuni,Beach,Iwakuni,Japan,Asia,False
+1940,History Museum - Iwakuni,Museum,Iwakuni,Japan,Asia,False
+1941,Local Bazaar - Iwakuni,Market,Iwakuni,Japan,Asia,False
+1942,Crystal Bay - nyk,Beach,nyk,Japan,Asia,False
+1943,Sacred Shrine - nyk,Temple,nyk,Japan,Asia,False
+1944,Grand Mosque - nyk,Temple,nyk,Japan,Asia,False
+1945,Night Market - nyk,Market,nyk,Japan,Asia,False
+1946,Cultural Heritage Center - North Pyongan Province,Museum,North Pyongan Province,North Korea,Asia,False
+1947,Cathedral - North Pyongan Province,Temple,North Pyongan Province,North Korea,Asia,False
+1948,Night Market - North Pyongan Province,Market,North Pyongan Province,North Korea,Asia,False
+1949,Flea Market - North Pyongan Province,Market,North Pyongan Province,North Korea,Asia,False
+1950,Golden Sand Beach - Wonju,Beach,Wonju,South Korea,Asia,False
+1951,Cultural Heritage Center - Wonju,Museum,Wonju,South Korea,Asia,False
+1952,Ancient Temple - Wonju,Temple,Wonju,South Korea,Asia,False
+1953,Ancient Temple - Wonju,Temple,Wonju,South Korea,Asia,False
+1954,Eco Park - Jeju,Park,Jeju,South Korea,Asia,False
+1955,Wildlife Reserve - Jeju,Park,Jeju,South Korea,Asia,False
+1956,Wildlife Reserve - Jeju,Park,Jeju,South Korea,Asia,False
+1957,Science Museum - Jeju,Museum,Jeju,South Korea,Asia,False
+1958,Grand Mosque - South Korea,Temple,South Korea,South Korea,Asia,False
+1959,Local Bazaar - South Korea,Market,South Korea,South Korea,Asia,False
+1960,Science Museum - South Korea,Museum,South Korea,South Korea,Asia,False
+1961,Grand Mosque - South Korea,Temple,South Korea,South Korea,Asia,False
+1962,Sunset Cove - Banqiao,Beach,Banqiao,Taiwan,Asia,False
+1963,Golden Sand Beach - Banqiao,Beach,Banqiao,Taiwan,Asia,False
+1964,Wildlife Reserve - Banqiao,Park,Banqiao,Taiwan,Asia,False
+1965,Cathedral - Banqiao,Temple,Banqiao,Taiwan,Asia,False
+1966,Flea Market - Taoyuan,Market,Taoyuan,Taiwan,Asia,False
+1967,Wildlife Reserve - Taoyuan,Park,Taoyuan,Taiwan,Asia,False
+1968,Wildlife Reserve - Taoyuan,Park,Taoyuan,Taiwan,Asia,False
+1969,Night Market - Taoyuan,Market,Taoyuan,Taiwan,Asia,False
+1970,Eco Park - Taipei,Park,Taipei,Taiwan,Asia,False
+1971,Crystal Bay - Taipei,Beach,Taipei,Taiwan,Asia,False
+1972,Wildlife Reserve - Taipei,Park,Taipei,Taiwan,Asia,False
+1973,Grand Mosque - Taipei,Temple,Taipei,Taiwan,Asia,False
+1974,Farmers' Market - Al Muharraq,Market,Al Muharraq,Bahrain,Asia,False
+1975,Flea Market - Al Muharraq,Market,Al Muharraq,Bahrain,Asia,False
+1976,Local Bazaar - Al Muharraq,Market,Al Muharraq,Bahrain,Asia,False
+1977,Ancient Temple - Al Muharraq,Temple,Al Muharraq,Bahrain,Asia,False
+1978,Golden Sand Beach - Manama,Beach,Manama,Bahrain,Asia,False
+1979,Golden Sand Beach - Manama,Beach,Manama,Bahrain,Asia,False
+1980,Golden Sand Beach - Manama,Beach,Manama,Bahrain,Asia,False
+1981,Ancient Temple - Manama,Temple,Manama,Bahrain,Asia,False
+1982,Science Museum - Amwaj Islands,Museum,Amwaj Islands,Bahrain,Asia,False
+1983,Eco Park - Amwaj Islands,Park,Amwaj Islands,Bahrain,Asia,False
+1984,Art Gallery - Amwaj Islands,Museum,Amwaj Islands,Bahrain,Asia,False
+1985,Ancient Temple - Amwaj Islands,Temple,Amwaj Islands,Bahrain,Asia,False
+1986,Crystal Bay - Ayia Napa,Beach,Ayia Napa,Cyprus,Asia,False
+1987,Grand Mosque - Ayia Napa,Temple,Ayia Napa,Cyprus,Asia,False
+1988,Wildlife Reserve - Ayia Napa,Park,Ayia Napa,Cyprus,Asia,False
+1989,Art Gallery - Ayia Napa,Museum,Ayia Napa,Cyprus,Asia,False
+1990,Eco Park - Chloraka,Park,Chloraka,Cyprus,Asia,False
+1991,Botanical Garden - Chloraka,Park,Chloraka,Cyprus,Asia,False
+1992,Cultural Heritage Center - Chloraka,Museum,Chloraka,Cyprus,Asia,False
+1993,Sunset Cove - Chloraka,Beach,Chloraka,Cyprus,Asia,False
+1994,Cultural Heritage Center - Kouklia,Museum,Kouklia,Cyprus,Asia,False
+1995,Cultural Heritage Center - Kouklia,Museum,Kouklia,Cyprus,Asia,False
+1996,Sacred Shrine - Kouklia,Temple,Kouklia,Cyprus,Asia,False
+1997,Cathedral - Kouklia,Temple,Kouklia,Cyprus,Asia,False
+1998,Flea Market - Iran,Market,Iran,Iran,Asia,False
+1999,Crystal Bay - Iran,Beach,Iran,Iran,Asia,False
+2000,Wildlife Reserve - Iran,Park,Iran,Iran,Asia,False
+2001,Farmers' Market - Iran,Market,Iran,Iran,Asia,False
+2002,Cultural Heritage Center - Isfahan,Museum,Isfahan,Iran,Asia,False
+2003,Sunset Cove - Isfahan,Beach,Isfahan,Iran,Asia,False
+2004,Crystal Bay - Isfahan,Beach,Isfahan,Iran,Asia,False
+2005,Cathedral - Isfahan,Temple,Isfahan,Iran,Asia,False
+2006,Wildlife Reserve - Now Shahr,Park,Now Shahr,Iran,Asia,False
+2007,Cultural Heritage Center - Now Shahr,Museum,Now Shahr,Iran,Asia,False
+2008,Science Museum - Now Shahr,Museum,Now Shahr,Iran,Asia,False
+2009,Cultural Heritage Center - Now Shahr,Museum,Now Shahr,Iran,Asia,False
+2010,Cultural Heritage Center - Baghdad,Museum,Baghdad,Iraq,Asia,False
+2011,Cultural Heritage Center - Baghdad,Museum,Baghdad,Iraq,Asia,False
+2012,Night Market - Baghdad,Market,Baghdad,Iraq,Asia,False
+2013,History Museum - Baghdad,Museum,Baghdad,Iraq,Asia,False
+2014,Crystal Bay - Sulaymaniyah,Beach,Sulaymaniyah,Iraq,Asia,False
+2015,Paradise Beach - Sulaymaniyah,Beach,Sulaymaniyah,Iraq,Asia,False
+2016,National Park - Sulaymaniyah,Park,Sulaymaniyah,Iraq,Asia,False
+2017,Farmers' Market - Sulaymaniyah,Market,Sulaymaniyah,Iraq,Asia,False
+2018,Flea Market - Bagdad,Market,Bagdad,Iraq,Asia,False
+2019,Golden Sand Beach - Bagdad,Beach,Bagdad,Iraq,Asia,False
+2020,Cathedral - Bagdad,Temple,Bagdad,Iraq,Asia,False
+2021,Cathedral - Bagdad,Temple,Bagdad,Iraq,Asia,False
+2022,Flea Market - Batzra,Market,Batzra,Israel,Asia,False
+2023,Science Museum - Batzra,Museum,Batzra,Israel,Asia,False
+2024,Golden Sand Beach - Batzra,Beach,Batzra,Israel,Asia,False
+2025,Crystal Bay - Batzra,Beach,Batzra,Israel,Asia,False
+2026,Sunset Cove - Beit She'an,Beach,Beit She'an,Israel,Asia,False
+2027,Paradise Beach - Beit She'an,Beach,Beit She'an,Israel,Asia,False
+2028,National Park - Beit She'an,Park,Beit She'an,Israel,Asia,False
+2029,Farmers' Market - Beit She'an,Market,Beit She'an,Israel,Asia,False
+2030,Science Museum - Israel,Museum,Israel,Israel,Asia,False
+2031,Botanical Garden - Israel,Park,Israel,Israel,Asia,False
+2032,National Park - Israel,Park,Israel,Israel,Asia,False
+2033,Science Museum - Israel,Museum,Israel,Israel,Asia,False
+2034,Golden Sand Beach - Amman,Beach,Amman,Jordan,Asia,False
+2035,Art Gallery - Amman,Museum,Amman,Jordan,Asia,False
+2036,Wildlife Reserve - Amman,Park,Amman,Jordan,Asia,False
+2037,Science Museum - Amman,Museum,Amman,Jordan,Asia,False
+2038,Flea Market - Jordan,Market,Jordan,Jordan,Asia,False
+2039,Cultural Heritage Center - Jordan,Museum,Jordan,Jordan,Asia,False
+2040,Local Bazaar - Jordan,Market,Jordan,Jordan,Asia,False
+2041,Ancient Temple - Jordan,Temple,Jordan,Jordan,Asia,False
+2042,Science Museum - Al Aqabah Governorate,Museum,Al Aqabah Governorate,Jordan,Asia,False
+2043,Grand Mosque - Al Aqabah Governorate,Temple,Al Aqabah Governorate,Jordan,Asia,False
+2044,Science Museum - Al Aqabah Governorate,Museum,Al Aqabah Governorate,Jordan,Asia,False
+2045,Cathedral - Al Aqabah Governorate,Temple,Al Aqabah Governorate,Jordan,Asia,False
+2046,Crystal Bay - Kuwait,Beach,Kuwait,Kuwait,Asia,False
+2047,Night Market - Kuwait,Market,Kuwait,Kuwait,Asia,False
+2048,Science Museum - Kuwait,Museum,Kuwait,Kuwait,Asia,False
+2049,Night Market - Kuwait,Market,Kuwait,Kuwait,Asia,False
+2050,Grand Mosque - Kuwait City,Temple,Kuwait City,Kuwait,Asia,False
+2051,History Museum - Kuwait City,Museum,Kuwait City,Kuwait,Asia,False
+2052,Night Market - Kuwait City,Market,Kuwait City,Kuwait,Asia,False
+2053,Golden Sand Beach - Kuwait City,Beach,Kuwait City,Kuwait,Asia,False
+2054,Cathedral - Salwa,Temple,Salwa,Kuwait,Asia,False
+2055,Flea Market - Salwa,Market,Salwa,Kuwait,Asia,False
+2056,Golden Sand Beach - Salwa,Beach,Salwa,Kuwait,Asia,False
+2057,Ancient Temple - Salwa,Temple,Salwa,Kuwait,Asia,False
+2058,Paradise Beach - Bchamoun,Beach,Bchamoun,Lebanon,Asia,False
+2059,National Park - Bchamoun,Park,Bchamoun,Lebanon,Asia,False
+2060,Cathedral - Bchamoun,Temple,Bchamoun,Lebanon,Asia,False
+2061,Paradise Beach - Bchamoun,Beach,Bchamoun,Lebanon,Asia,False
+2062,Golden Sand Beach - Beirut,Beach,Beirut,Lebanon,Asia,False
+2063,Art Gallery - Beirut,Museum,Beirut,Lebanon,Asia,False
+2064,Sunset Cove - Beirut,Beach,Beirut,Lebanon,Asia,False
+2065,Cultural Heritage Center - Beirut,Museum,Beirut,Lebanon,Asia,False
+2066,Flea Market - Tripoli,Market,Tripoli,Lebanon,Asia,False
+2067,Local Bazaar - Tripoli,Market,Tripoli,Lebanon,Asia,False
+2068,Local Bazaar - Tripoli,Market,Tripoli,Lebanon,Asia,False
+2069,Sacred Shrine - Tripoli,Temple,Tripoli,Lebanon,Asia,False
+2070,Local Bazaar - Tripoli,Market,Tripoli,Libya,Asia,False
+2071,Art Gallery - Tripoli,Museum,Tripoli,Libya,Asia,False
+2072,Paradise Beach - Tripoli,Beach,Tripoli,Libya,Asia,False
+2073,History Museum - Tripoli,Museum,Tripoli,Libya,Asia,False
+2074,Sacred Shrine - Muscat Governorate,Temple,Muscat Governorate,Oman,Asia,False
+2075,Local Bazaar - Muscat Governorate,Market,Muscat Governorate,Oman,Asia,False
+2076,Art Gallery - Muscat Governorate,Museum,Muscat Governorate,Oman,Asia,False
+2077,Night Market - Muscat Governorate,Market,Muscat Governorate,Oman,Asia,False
+2078,National Park - Seeb,Park,Seeb,Oman,Asia,False
+2079,History Museum - Seeb,Museum,Seeb,Oman,Asia,False
+2080,Wildlife Reserve - Seeb,Park,Seeb,Oman,Asia,False
+2081,Cultural Heritage Center - Seeb,Museum,Seeb,Oman,Asia,False
+2082,Crystal Bay - Muscat,Beach,Muscat,Oman,Asia,False
+2083,Sacred Shrine - Muscat,Temple,Muscat,Oman,Asia,False
+2084,Flea Market - Muscat,Market,Muscat,Oman,Asia,False
+2085,Wildlife Reserve - Muscat,Park,Muscat,Oman,Asia,False
+2086,Cathedral - Jericho,Temple,Jericho,Palestine,Asia,False
+2087,History Museum - Jericho,Museum,Jericho,Palestine,Asia,False
+2088,Grand Mosque - Jericho,Temple,Jericho,Palestine,Asia,False
+2089,Crystal Bay - Jericho,Beach,Jericho,Palestine,Asia,False
+2090,Crystal Bay - West Bank,Beach,West Bank,Palestine,Asia,False
+2091,Crystal Bay - West Bank,Beach,West Bank,Palestine,Asia,False
+2092,Paradise Beach - West Bank,Beach,West Bank,Palestine,Asia,False
+2093,Botanical Garden - West Bank,Park,West Bank,Palestine,Asia,False
+2094,History Museum - Hebron,Museum,Hebron,Palestine,Asia,False
+2095,Sacred Shrine - Hebron,Temple,Hebron,Palestine,Asia,False
+2096,Cultural Heritage Center - Hebron,Museum,Hebron,Palestine,Asia,False
+2097,Farmers' Market - Hebron,Market,Hebron,Palestine,Asia,False
+2098,Night Market - Al-Rayyan,Market,Al-Rayyan,Qatar,Asia,False
+2099,Night Market - Al-Rayyan,Market,Al-Rayyan,Qatar,Asia,False
+2100,Golden Sand Beach - Al-Rayyan,Beach,Al-Rayyan,Qatar,Asia,False
+2101,Cathedral - Al-Rayyan,Temple,Al-Rayyan,Qatar,Asia,False
+2102,Ancient Temple - Qatar,Temple,Qatar,Qatar,Asia,False
+2103,History Museum - Qatar,Museum,Qatar,Qatar,Asia,False
+2104,Art Gallery - Qatar,Museum,Qatar,Qatar,Asia,False
+2105,Cultural Heritage Center - Qatar,Museum,Qatar,Qatar,Asia,False
+2106,Art Gallery - Doha,Museum,Doha,Qatar,Asia,False
+2107,Cathedral - Doha,Temple,Doha,Qatar,Asia,False
+2108,Farmers' Market - Doha,Market,Doha,Qatar,Asia,False
+2109,History Museum - Doha,Museum,Doha,Qatar,Asia,False
+2110,Botanical Garden - Medina,Park,Medina,Saudi Arabia,Asia,False
+2111,Cathedral - Medina,Temple,Medina,Saudi Arabia,Asia,False
+2112,Wildlife Reserve - Medina,Park,Medina,Saudi Arabia,Asia,False
+2113,Paradise Beach - Medina,Beach,Medina,Saudi Arabia,Asia,False
+2114,Golden Sand Beach - Jeddah Saudi Arabia,Beach,Jeddah Saudi Arabia,Saudi Arabia,Asia,False
+2115,Golden Sand Beach - Jeddah Saudi Arabia,Beach,Jeddah Saudi Arabia,Saudi Arabia,Asia,False
+2116,Wildlife Reserve - Jeddah Saudi Arabia,Park,Jeddah Saudi Arabia,Saudi Arabia,Asia,False
+2117,Sunset Cove - Jeddah Saudi Arabia,Beach,Jeddah Saudi Arabia,Saudi Arabia,Asia,False
+2118,Local Bazaar - Al Hofuf,Market,Al Hofuf,Saudi Arabia,Asia,False
+2119,Paradise Beach - Al Hofuf,Beach,Al Hofuf,Saudi Arabia,Asia,False
+2120,Grand Mosque - Al Hofuf,Temple,Al Hofuf,Saudi Arabia,Asia,False
+2121,Paradise Beach - Al Hofuf,Beach,Al Hofuf,Saudi Arabia,Asia,False
+2122,Wildlife Reserve - Bursa,Park,Bursa,Turkey,Asia,False
+2123,Crystal Bay - Bursa,Beach,Bursa,Turkey,Asia,False
+2124,Botanical Garden - Bursa,Park,Bursa,Turkey,Asia,False
+2125,Local Bazaar - Bursa,Market,Bursa,Turkey,Asia,False
+2126,Ancient Temple - Goreme,Temple,Goreme,Turkey,Asia,False
+2127,Ancient Temple - Goreme,Temple,Goreme,Turkey,Asia,False
+2128,Flea Market - Goreme,Market,Goreme,Turkey,Asia,False
+2129,Paradise Beach - Goreme,Beach,Goreme,Turkey,Asia,False
+2130,Art Gallery - Datca,Museum,Datca,Turkey,Asia,False
+2131,Art Gallery - Datca,Museum,Datca,Turkey,Asia,False
+2132,Crystal Bay - Datca,Beach,Datca,Turkey,Asia,False
+2133,Eco Park - Datca,Park,Datca,Turkey,Asia,False
+2134,National Park - Emirate of Dubai,Park,Emirate of Dubai,United Arab Emirates,Asia,False
+2135,History Museum - Emirate of Dubai,Museum,Emirate of Dubai,United Arab Emirates,Asia,False
+2136,Ancient Temple - Emirate of Dubai,Temple,Emirate of Dubai,United Arab Emirates,Asia,False
+2137,Ancient Temple - Emirate of Dubai,Temple,Emirate of Dubai,United Arab Emirates,Asia,False
+2138,Paradise Beach - Riverland,Beach,Riverland,United Arab Emirates,Asia,False
+2139,Grand Mosque - Riverland,Temple,Riverland,United Arab Emirates,Asia,False
+2140,Cathedral - Riverland,Temple,Riverland,United Arab Emirates,Asia,False
+2141,History Museum - Riverland,Museum,Riverland,United Arab Emirates,Asia,False
+2142,Night Market - Abu Dhabi,Market,Abu Dhabi,United Arab Emirates,Asia,False
+2143,Botanical Garden - Abu Dhabi,Park,Abu Dhabi,United Arab Emirates,Asia,False
+2144,Cultural Heritage Center - Abu Dhabi,Museum,Abu Dhabi,United Arab Emirates,Asia,False
+2145,Sacred Shrine - Abu Dhabi,Temple,Abu Dhabi,United Arab Emirates,Asia,False
+2146,Science Museum - Kabul,Museum,Kabul,Afghanistan,Asia,False
+2147,Paradise Beach - Kabul,Beach,Kabul,Afghanistan,Asia,False
+2148,Science Museum - Kabul,Museum,Kabul,Afghanistan,Asia,False
+2149,National Park - Kabul,Park,Kabul,Afghanistan,Asia,False
+2150,Eco Park - Bagram,Park,Bagram,Afghanistan,Asia,False
+2151,Night Market - Bagram,Market,Bagram,Afghanistan,Asia,False
+2152,Eco Park - Bagram,Park,Bagram,Afghanistan,Asia,False
+2153,Crystal Bay - Bagram,Beach,Bagram,Afghanistan,Asia,False
+2154,Golden Sand Beach - Bangladesh,Beach,Bangladesh,Bangladesh,Asia,False
+2155,Sacred Shrine - Bangladesh,Temple,Bangladesh,Bangladesh,Asia,False
+2156,Sacred Shrine - Bangladesh,Temple,Bangladesh,Bangladesh,Asia,False
+2157,National Park - Bangladesh,Park,Bangladesh,Bangladesh,Asia,False
+2158,Eco Park - Barisal Division,Park,Barisal Division,Bangladesh,Asia,False
+2159,Sunset Cove - Barisal Division,Beach,Barisal Division,Bangladesh,Asia,False
+2160,Sunset Cove - Barisal Division,Beach,Barisal Division,Bangladesh,Asia,False
+2161,Science Museum - Barisal Division,Museum,Barisal Division,Bangladesh,Asia,False
+2162,Ancient Temple - Dhaka City,Temple,Dhaka City,Bangladesh,Asia,False
+2163,Cultural Heritage Center - Dhaka City,Museum,Dhaka City,Bangladesh,Asia,False
+2164,History Museum - Dhaka City,Museum,Dhaka City,Bangladesh,Asia,False
+2165,Sacred Shrine - Dhaka City,Temple,Dhaka City,Bangladesh,Asia,False
+2166,Crystal Bay - Thimphu,Beach,Thimphu,Bhutan,Asia,False
+2167,Paradise Beach - Thimphu,Beach,Thimphu,Bhutan,Asia,False
+2168,Eco Park - Thimphu,Park,Thimphu,Bhutan,Asia,False
+2169,Sacred Shrine - Thimphu,Temple,Thimphu,Bhutan,Asia,False
+2170,Cultural Heritage Center - Paro,Museum,Paro,Bhutan,Asia,False
+2171,Sacred Shrine - Paro,Temple,Paro,Bhutan,Asia,False
+2172,Wildlife Reserve - Paro,Park,Paro,Bhutan,Asia,False
+2173,National Park - Paro,Park,Paro,Bhutan,Asia,False
+2174,Paradise Beach - Kasauli,Beach,Kasauli,India,Asia,False
+2175,Grand Mosque - Kasauli,Temple,Kasauli,India,Asia,False
+2176,Golden Sand Beach - Kasauli,Beach,Kasauli,India,Asia,False
+2177,Crystal Bay - Kasauli,Beach,Kasauli,India,Asia,False
+2178,Local Bazaar - Kochi,Market,Kochi,India,Asia,False
+2179,Wildlife Reserve - Kochi,Park,Kochi,India,Asia,False
+2180,Cathedral - Kochi,Temple,Kochi,India,Asia,False
+2181,Local Bazaar - Kochi,Market,Kochi,India,Asia,False
+2182,Flea Market - Warangal,Market,Warangal,India,Asia,False
+2183,Wildlife Reserve - Warangal,Park,Warangal,India,Asia,False
+2184,Crystal Bay - Warangal,Beach,Warangal,India,Asia,False
+2185,Cultural Heritage Center - Warangal,Museum,Warangal,India,Asia,False
+2186,Cultural Heritage Center - Hulhumale Maldives,Museum,Hulhumale Maldives,Maldives,Asia,False
+2187,National Park - Hulhumale Maldives,Park,Hulhumale Maldives,Maldives,Asia,False
+2188,Eco Park - Hulhumale Maldives,Park,Hulhumale Maldives,Maldives,Asia,False
+2189,Science Museum - Hulhumale Maldives,Museum,Hulhumale Maldives,Maldives,Asia,False
+2190,Ancient Temple - Addu City,Temple,Addu City,Maldives,Asia,False
+2191,Grand Mosque - Addu City,Temple,Addu City,Maldives,Asia,False
+2192,Night Market - Addu City,Market,Addu City,Maldives,Asia,False
+2193,Art Gallery - Addu City,Museum,Addu City,Maldives,Asia,False
+2194,Crystal Bay - Male,Beach,Male,Maldives,Asia,False
+2195,Wildlife Reserve - Male,Park,Male,Maldives,Asia,False
+2196,Cathedral - Male,Temple,Male,Maldives,Asia,False
+2197,Paradise Beach - Male,Beach,Male,Maldives,Asia,False
+2198,Flea Market - Bhaktapur,Market,Bhaktapur,Nepal,Asia,False
+2199,Art Gallery - Bhaktapur,Museum,Bhaktapur,Nepal,Asia,False
+2200,Local Bazaar - Bhaktapur,Market,Bhaktapur,Nepal,Asia,False
+2201,Eco Park - Bhaktapur,Park,Bhaktapur,Nepal,Asia,False
+2202,Ancient Temple - Dharan,Temple,Dharan,Nepal,Asia,False
+2203,National Park - Dharan,Park,Dharan,Nepal,Asia,False
+2204,Sacred Shrine - Dharan,Temple,Dharan,Nepal,Asia,False
+2205,Science Museum - Dharan,Museum,Dharan,Nepal,Asia,False
+2206,Science Museum - Patan (Lalitpur),Museum,Patan (Lalitpur),Nepal,Asia,False
+2207,Grand Mosque - Patan (Lalitpur),Temple,Patan (Lalitpur),Nepal,Asia,False
+2208,Flea Market - Patan (Lalitpur),Market,Patan (Lalitpur),Nepal,Asia,False
+2209,Paradise Beach - Patan (Lalitpur),Beach,Patan (Lalitpur),Nepal,Asia,False
+2210,National Park - Sahiwal,Park,Sahiwal,Pakistan,Asia,False
+2211,Crystal Bay - Sahiwal,Beach,Sahiwal,Pakistan,Asia,False
+2212,History Museum - Sahiwal,Museum,Sahiwal,Pakistan,Asia,False
+2213,Cathedral - Sahiwal,Temple,Sahiwal,Pakistan,Asia,False
+2214,Golden Sand Beach - Hyderabad,Beach,Hyderabad,Pakistan,Asia,False
+2215,Cathedral - Hyderabad,Temple,Hyderabad,Pakistan,Asia,False
+2216,Paradise Beach - Hyderabad,Beach,Hyderabad,Pakistan,Asia,False
+2217,Crystal Bay - Hyderabad,Beach,Hyderabad,Pakistan,Asia,False
+2218,Botanical Garden - Lahore,Park,Lahore,Pakistan,Asia,False
+2219,History Museum - Lahore,Museum,Lahore,Pakistan,Asia,False
+2220,Local Bazaar - Lahore,Market,Lahore,Pakistan,Asia,False
+2221,Science Museum - Lahore,Museum,Lahore,Pakistan,Asia,False
+2222,Cultural Heritage Center - Unawatuna,Museum,Unawatuna,Sri Lanka,Asia,False
+2223,History Museum - Unawatuna,Museum,Unawatuna,Sri Lanka,Asia,False
+2224,Science Museum - Unawatuna,Museum,Unawatuna,Sri Lanka,Asia,False
+2225,Golden Sand Beach - Unawatuna,Beach,Unawatuna,Sri Lanka,Asia,False
+2226,Night Market - Maharagama,Market,Maharagama,Sri Lanka,Asia,False
+2227,Sacred Shrine - Maharagama,Temple,Maharagama,Sri Lanka,Asia,False
+2228,Flea Market - Maharagama,Market,Maharagama,Sri Lanka,Asia,False
+2229,History Museum - Maharagama,Museum,Maharagama,Sri Lanka,Asia,False
+2230,Grand Mosque - Jaffna,Temple,Jaffna,Sri Lanka,Asia,False
+2231,Botanical Garden - Jaffna,Park,Jaffna,Sri Lanka,Asia,False
+2232,Cathedral - Jaffna,Temple,Jaffna,Sri Lanka,Asia,False
+2233,Paradise Beach - Jaffna,Beach,Jaffna,Sri Lanka,Asia,False
+2234,Art Gallery - Kuala Belait,Museum,Kuala Belait,Brunei Darussalam,Asia,False
+2235,History Museum - Kuala Belait,Museum,Kuala Belait,Brunei Darussalam,Asia,False
+2236,Cathedral - Kuala Belait,Temple,Kuala Belait,Brunei Darussalam,Asia,False
+2237,Wildlife Reserve - Kuala Belait,Park,Kuala Belait,Brunei Darussalam,Asia,False
+2238,Golden Sand Beach - Brunei,Beach,Brunei,Brunei Darussalam,Asia,False
+2239,Sacred Shrine - Brunei,Temple,Brunei,Brunei Darussalam,Asia,False
+2240,Wildlife Reserve - Brunei,Park,Brunei,Brunei Darussalam,Asia,False
+2241,Local Bazaar - Brunei,Market,Brunei,Brunei Darussalam,Asia,False
+2242,Grand Mosque - Kampong Jerudong,Temple,Kampong Jerudong,Brunei Darussalam,Asia,False
+2243,History Museum - Kampong Jerudong,Museum,Kampong Jerudong,Brunei Darussalam,Asia,False
+2244,Golden Sand Beach - Kampong Jerudong,Beach,Kampong Jerudong,Brunei Darussalam,Asia,False
+2245,Paradise Beach - Kampong Jerudong,Beach,Kampong Jerudong,Brunei Darussalam,Asia,False
+2246,Sunset Cove - Siem Reap Province,Beach,Siem Reap Province,Cambodia,Asia,False
+2247,Flea Market - Siem Reap Province,Market,Siem Reap Province,Cambodia,Asia,False
+2248,Ancient Temple - Siem Reap Province,Temple,Siem Reap Province,Cambodia,Asia,False
+2249,Wildlife Reserve - Siem Reap Province,Park,Siem Reap Province,Cambodia,Asia,False
+2250,National Park - Cambodia,Park,Cambodia,Cambodia,Asia,False
+2251,Art Gallery - Cambodia,Museum,Cambodia,Cambodia,Asia,False
+2252,Sacred Shrine - Cambodia,Temple,Cambodia,Cambodia,Asia,False
+2253,Cathedral - Cambodia,Temple,Cambodia,Cambodia,Asia,False
+2254,Ancient Temple - Poipet,Temple,Poipet,Cambodia,Asia,False
+2255,Art Gallery - Poipet,Museum,Poipet,Cambodia,Asia,False
+2256,Ancient Temple - Poipet,Temple,Poipet,Cambodia,Asia,False
+2257,Sacred Shrine - Poipet,Temple,Poipet,Cambodia,Asia,False
+2258,History Museum - Dili District,Museum,Dili District,East Timor,Asia,False
+2259,National Park - Dili District,Park,Dili District,East Timor,Asia,False
+2260,Art Gallery - Dili District,Museum,Dili District,East Timor,Asia,False
+2261,Art Gallery - Dili District,Museum,Dili District,East Timor,Asia,False
+2262,Night Market - Metiaut,Market,Metiaut,East Timor,Asia,False
+2263,Science Museum - Metiaut,Museum,Metiaut,East Timor,Asia,False
+2264,History Museum - Metiaut,Museum,Metiaut,East Timor,Asia,False
+2265,Cathedral - Metiaut,Temple,Metiaut,East Timor,Asia,False
+2266,Local Bazaar - Dili,Market,Dili,East Timor,Asia,False
+2267,Cathedral - Dili,Temple,Dili,East Timor,Asia,False
+2268,Botanical Garden - Dili,Park,Dili,East Timor,Asia,False
+2269,Crystal Bay - Dili,Beach,Dili,East Timor,Asia,False
+2270,Paradise Beach - Tembagapura,Beach,Tembagapura,Indonesia,Asia,False
+2271,Cathedral - Tembagapura,Temple,Tembagapura,Indonesia,Asia,False
+2272,Paradise Beach - Tembagapura,Beach,Tembagapura,Indonesia,Asia,False
+2273,Cathedral - Tembagapura,Temple,Tembagapura,Indonesia,Asia,False
+2274,Grand Mosque - Manado,Temple,Manado,Indonesia,Asia,False
+2275,Science Museum - Manado,Museum,Manado,Indonesia,Asia,False
+2276,Flea Market - Manado,Market,Manado,Indonesia,Asia,False
+2277,Cultural Heritage Center - Manado,Museum,Manado,Indonesia,Asia,False
+2278,Paradise Beach - Gili Meno,Beach,Gili Meno,Indonesia,Asia,False
+2279,Eco Park - Gili Meno,Park,Gili Meno,Indonesia,Asia,False
+2280,Cathedral - Gili Meno,Temple,Gili Meno,Indonesia,Asia,False
+2281,Sunset Cove - Gili Meno,Beach,Gili Meno,Indonesia,Asia,False
+2282,Sunset Cove - Laos,Beach,Laos,Laos,Asia,False
+2283,Wildlife Reserve - Laos,Park,Laos,Laos,Asia,False
+2284,Ancient Temple - Laos,Temple,Laos,Laos,Asia,False
+2285,Local Bazaar - Laos,Market,Laos,Laos,Asia,False
+2286,Farmers' Market - Luang Namtha,Market,Luang Namtha,Laos,Asia,False
+2287,Cultural Heritage Center - Luang Namtha,Museum,Luang Namtha,Laos,Asia,False
+2288,Flea Market - Luang Namtha,Market,Luang Namtha,Laos,Asia,False
+2289,Crystal Bay - Luang Namtha,Beach,Luang Namtha,Laos,Asia,False
+2290,Local Bazaar - Vientiane,Market,Vientiane,Laos,Asia,False
+2291,Science Museum - Vientiane,Museum,Vientiane,Laos,Asia,False
+2292,Golden Sand Beach - Vientiane,Beach,Vientiane,Laos,Asia,False
+2293,Art Gallery - Vientiane,Museum,Vientiane,Laos,Asia,False
+2294,Eco Park - Cheras,Park,Cheras,Malaysia,Asia,False
+2295,Cathedral - Cheras,Temple,Cheras,Malaysia,Asia,False
+2296,Ancient Temple - Cheras,Temple,Cheras,Malaysia,Asia,False
+2297,Flea Market - Cheras,Market,Cheras,Malaysia,Asia,False
+2298,Sunset Cove - Kota Bharu,Beach,Kota Bharu,Malaysia,Asia,False
+2299,Grand Mosque - Kota Bharu,Temple,Kota Bharu,Malaysia,Asia,False
+2300,Farmers' Market - Kota Bharu,Market,Kota Bharu,Malaysia,Asia,False
+2301,Sacred Shrine - Kota Bharu,Temple,Kota Bharu,Malaysia,Asia,False
+2302,Golden Sand Beach - Kota Kinabalu District,Beach,Kota Kinabalu District,Malaysia,Asia,False
+2303,Night Market - Kota Kinabalu District,Market,Kota Kinabalu District,Malaysia,Asia,False
+2304,Wildlife Reserve - Kota Kinabalu District,Park,Kota Kinabalu District,Malaysia,Asia,False
+2305,Cultural Heritage Center - Kota Kinabalu District,Museum,Kota Kinabalu District,Malaysia,Asia,False
+2306,Ancient Temple - Yangon,Temple,Yangon,Myanmar,Asia,False
+2307,Paradise Beach - Yangon,Beach,Yangon,Myanmar,Asia,False
+2308,Flea Market - Yangon,Market,Yangon,Myanmar,Asia,False
+2309,Ancient Temple - Yangon,Temple,Yangon,Myanmar,Asia,False
+2310,Flea Market - Yangon Region,Market,Yangon Region,Myanmar,Asia,False
+2311,Night Market - Yangon Region,Market,Yangon Region,Myanmar,Asia,False
+2312,Botanical Garden - Yangon Region,Park,Yangon Region,Myanmar,Asia,False
+2313,Sunset Cove - Yangon Region,Beach,Yangon Region,Myanmar,Asia,False
+2314,Local Bazaar - Mandalay,Market,Mandalay,Myanmar,Asia,False
+2315,Flea Market - Mandalay,Market,Mandalay,Myanmar,Asia,False
+2316,Cathedral - Mandalay,Temple,Mandalay,Myanmar,Asia,False
+2317,Wildlife Reserve - Mandalay,Park,Mandalay,Myanmar,Asia,False
+2318,Night Market - Siargao Island,Market,Siargao Island,Philippines,Asia,False
+2319,Wildlife Reserve - Siargao Island,Park,Siargao Island,Philippines,Asia,False
+2320,Cultural Heritage Center - Siargao Island,Museum,Siargao Island,Philippines,Asia,False
+2321,Grand Mosque - Siargao Island,Temple,Siargao Island,Philippines,Asia,False
+2322,Grand Mosque - Moalboal,Temple,Moalboal,Philippines,Asia,False
+2323,Cathedral - Moalboal,Temple,Moalboal,Philippines,Asia,False
+2324,Botanical Garden - Moalboal,Park,Moalboal,Philippines,Asia,False
+2325,Science Museum - Moalboal,Museum,Moalboal,Philippines,Asia,False
+2326,Grand Mosque - Panglao,Temple,Panglao,Philippines,Asia,False
+2327,Science Museum - Panglao,Museum,Panglao,Philippines,Asia,False
+2328,Paradise Beach - Panglao,Beach,Panglao,Philippines,Asia,False
+2329,Botanical Garden - Panglao,Park,Panglao,Philippines,Asia,False
+2330,Ancient Temple - just back in Singapore,Temple,just back in Singapore,Singapore,Asia,False
+2331,Golden Sand Beach - just back in Singapore,Beach,just back in Singapore,Singapore,Asia,False
+2332,Local Bazaar - just back in Singapore,Market,just back in Singapore,Singapore,Asia,False
+2333,Sacred Shrine - just back in Singapore,Temple,just back in Singapore,Singapore,Asia,False
+2334,Flea Market - Pasir Ris,Market,Pasir Ris,Singapore,Asia,False
+2335,Wildlife Reserve - Pasir Ris,Park,Pasir Ris,Singapore,Asia,False
+2336,Art Gallery - Pasir Ris,Museum,Pasir Ris,Singapore,Asia,False
+2337,Eco Park - Pasir Ris,Park,Pasir Ris,Singapore,Asia,False
+2338,Cathedral - Lion City,Temple,Lion City,Singapore,Asia,False
+2339,Farmers' Market - Lion City,Market,Lion City,Singapore,Asia,False
+2340,Eco Park - Lion City,Park,Lion City,Singapore,Asia,False
+2341,Art Gallery - Lion City,Museum,Lion City,Singapore,Asia,False
+2342,Local Bazaar - Ko Lanta,Market,Ko Lanta,Thailand,Asia,False
+2343,Golden Sand Beach - Ko Lanta,Beach,Ko Lanta,Thailand,Asia,False
+2344,Sunset Cove - Ko Lanta,Beach,Ko Lanta,Thailand,Asia,False
+2345,Local Bazaar - Ko Lanta,Market,Ko Lanta,Thailand,Asia,False
+2346,Art Gallery - Chonburi,Museum,Chonburi,Thailand,Asia,False
+2347,Wildlife Reserve - Chonburi,Park,Chonburi,Thailand,Asia,False
+2348,Golden Sand Beach - Chonburi,Beach,Chonburi,Thailand,Asia,False
+2349,Eco Park - Chonburi,Park,Chonburi,Thailand,Asia,False
+2350,Cultural Heritage Center - Lop Buri,Museum,Lop Buri,Thailand,Asia,False
+2351,Night Market - Lop Buri,Market,Lop Buri,Thailand,Asia,False
+2352,Ancient Temple - Lop Buri,Temple,Lop Buri,Thailand,Asia,False
+2353,Wildlife Reserve - Lop Buri,Park,Lop Buri,Thailand,Asia,False
+2354,Cultural Heritage Center - Hai Phong,Museum,Hai Phong,Vietnam,Asia,False
+2355,Eco Park - Hai Phong,Park,Hai Phong,Vietnam,Asia,False
+2356,Cultural Heritage Center - Hai Phong,Museum,Hai Phong,Vietnam,Asia,False
+2357,Sunset Cove - Hai Phong,Beach,Hai Phong,Vietnam,Asia,False
+2358,Night Market - Hue,Market,Hue,Vietnam,Asia,False
+2359,Wildlife Reserve - Hue,Park,Hue,Vietnam,Asia,False
+2360,Sacred Shrine - Hue,Temple,Hue,Vietnam,Asia,False
+2361,Wildlife Reserve - Hue,Park,Hue,Vietnam,Asia,False
+2362,Sacred Shrine - Bac Ninh,Temple,Bac Ninh,Vietnam,Asia,False
+2363,Sunset Cove - Bac Ninh,Beach,Bac Ninh,Vietnam,Asia,False
+2364,Botanical Garden - Bac Ninh,Park,Bac Ninh,Vietnam,Asia,False
+2365,Wildlife Reserve - Bac Ninh,Park,Bac Ninh,Vietnam,Asia,False
+2366,Cathedral - Kings Beach,Temple,Kings Beach,Australia,Australia & Oceania,False
+2367,Ancient Temple - Kings Beach,Temple,Kings Beach,Australia,Australia & Oceania,False
+2368,Grand Mosque - Kings Beach,Temple,Kings Beach,Australia,Australia & Oceania,False
+2369,Art Gallery - Kings Beach,Museum,Kings Beach,Australia,Australia & Oceania,False
+2370,Farmers' Market - St Peters,Market,St Peters,Australia,Australia & Oceania,False
+2371,Art Gallery - St Peters,Museum,St Peters,Australia,Australia & Oceania,False
+2372,History Museum - St Peters,Museum,St Peters,Australia,Australia & Oceania,False
+2373,Eco Park - St Peters,Park,St Peters,Australia,Australia & Oceania,False
+2374,Science Museum - Brighton,Museum,Brighton,Australia,Australia & Oceania,False
+2375,Golden Sand Beach - Brighton,Beach,Brighton,Australia,Australia & Oceania,False
+2376,History Museum - Brighton,Museum,Brighton,Australia,Australia & Oceania,False
+2377,Sacred Shrine - Brighton,Temple,Brighton,Australia,Australia & Oceania,False
+2378,History Museum - Colo-I-Suva,Museum,Colo-I-Suva,Fiji,Australia & Oceania,False
+2379,History Museum - Colo-I-Suva,Museum,Colo-I-Suva,Fiji,Australia & Oceania,False
+2380,History Museum - Colo-I-Suva,Museum,Colo-I-Suva,Fiji,Australia & Oceania,False
+2381,Flea Market - Colo-I-Suva,Market,Colo-I-Suva,Fiji,Australia & Oceania,False
+2382,Paradise Beach - Denarau Island,Beach,Denarau Island,Fiji,Australia & Oceania,False
+2383,Art Gallery - Denarau Island,Museum,Denarau Island,Fiji,Australia & Oceania,False
+2384,Cathedral - Denarau Island,Temple,Denarau Island,Fiji,Australia & Oceania,False
+2385,National Park - Denarau Island,Park,Denarau Island,Fiji,Australia & Oceania,False
+2386,Golden Sand Beach - Viti Levu,Beach,Viti Levu,Fiji,Australia & Oceania,False
+2387,Wildlife Reserve - Viti Levu,Park,Viti Levu,Fiji,Australia & Oceania,False
+2388,Crystal Bay - Viti Levu,Beach,Viti Levu,Fiji,Australia & Oceania,False
+2389,Ancient Temple - Viti Levu,Temple,Viti Levu,Fiji,Australia & Oceania,False
+2390,Paradise Beach - French Polynesia,Beach,French Polynesia,French Polynesia,Australia & Oceania,False
+2391,Golden Sand Beach - French Polynesia,Beach,French Polynesia,French Polynesia,Australia & Oceania,False
+2392,Ancient Temple - French Polynesia,Temple,French Polynesia,French Polynesia,Australia & Oceania,False
+2393,Cultural Heritage Center - French Polynesia,Museum,French Polynesia,French Polynesia,Australia & Oceania,False
+2394,Flea Market - Tahiti,Market,Tahiti,French Polynesia,Australia & Oceania,False
+2395,Wildlife Reserve - Tahiti,Park,Tahiti,French Polynesia,Australia & Oceania,False
+2396,Cultural Heritage Center - Tahiti,Museum,Tahiti,French Polynesia,Australia & Oceania,False
+2397,Cathedral - Tahiti,Temple,Tahiti,French Polynesia,Australia & Oceania,False
+2398,Botanical Garden - Moorea,Park,Moorea,French Polynesia,Australia & Oceania,False
+2399,Crystal Bay - Moorea,Beach,Moorea,French Polynesia,Australia & Oceania,False
+2400,History Museum - Moorea,Museum,Moorea,French Polynesia,Australia & Oceania,False
+2401,Cultural Heritage Center - Moorea,Museum,Moorea,French Polynesia,Australia & Oceania,False
+2402,Crystal Bay - Guam,Beach,Guam,Mariana Islands,Australia & Oceania,False
+2403,Botanical Garden - Guam,Park,Guam,Mariana Islands,Australia & Oceania,False
+2404,Sacred Shrine - Guam,Temple,Guam,Mariana Islands,Australia & Oceania,False
+2405,Art Gallery - Guam,Museum,Guam,Mariana Islands,Australia & Oceania,False
+2406,Art Gallery - Tamuning,Museum,Tamuning,Mariana Islands,Australia & Oceania,False
+2407,Flea Market - Tamuning,Market,Tamuning,Mariana Islands,Australia & Oceania,False
+2408,Sunset Cove - Tamuning,Beach,Tamuning,Mariana Islands,Australia & Oceania,False
+2409,Cultural Heritage Center - Tamuning,Museum,Tamuning,Mariana Islands,Australia & Oceania,False
+2410,Local Bazaar - Dededo,Market,Dededo,Mariana Islands,Australia & Oceania,False
+2411,Crystal Bay - Dededo,Beach,Dededo,Mariana Islands,Australia & Oceania,False
+2412,Botanical Garden - Dededo,Park,Dededo,Mariana Islands,Australia & Oceania,False
+2413,Cultural Heritage Center - Dededo,Museum,Dededo,Mariana Islands,Australia & Oceania,False
+2414,Night Market - Kwajalein Island,Market,Kwajalein Island,Marshall Islands,Australia & Oceania,False
+2415,Art Gallery - Kwajalein Island,Museum,Kwajalein Island,Marshall Islands,Australia & Oceania,False
+2416,Sunset Cove - Kwajalein Island,Beach,Kwajalein Island,Marshall Islands,Australia & Oceania,False
+2417,Crystal Bay - Kwajalein Island,Beach,Kwajalein Island,Marshall Islands,Australia & Oceania,False
+2418,Science Museum - Ebeye Island,Museum,Ebeye Island,Marshall Islands,Australia & Oceania,False
+2419,Eco Park - Ebeye Island,Park,Ebeye Island,Marshall Islands,Australia & Oceania,False
+2420,History Museum - Ebeye Island,Museum,Ebeye Island,Marshall Islands,Australia & Oceania,False
+2421,Sacred Shrine - Ebeye Island,Temple,Ebeye Island,Marshall Islands,Australia & Oceania,False
+2422,National Park - Noumea,Park,Noumea,New Caledonia,Australia & Oceania,False
+2423,Eco Park - Noumea,Park,Noumea,New Caledonia,Australia & Oceania,False
+2424,Art Gallery - Noumea,Museum,Noumea,New Caledonia,Australia & Oceania,False
+2425,Cultural Heritage Center - Noumea,Museum,Noumea,New Caledonia,Australia & Oceania,False
+2426,Flea Market - NoumÃ©a,Market,NoumÃ©a,New Caledonia,Australia & Oceania,False
+2427,Wildlife Reserve - NoumÃ©a,Park,NoumÃ©a,New Caledonia,Australia & Oceania,False
+2428,Paradise Beach - NoumÃ©a,Beach,NoumÃ©a,New Caledonia,Australia & Oceania,False
+2429,National Park - NoumÃ©a,Park,NoumÃ©a,New Caledonia,Australia & Oceania,False
+2430,Night Market - North Shore,Market,North Shore,New Zealand,Australia & Oceania,False
+2431,Eco Park - North Shore,Park,North Shore,New Zealand,Australia & Oceania,False
+2432,Sunset Cove - North Shore,Beach,North Shore,New Zealand,Australia & Oceania,False
+2433,Cathedral - North Shore,Temple,North Shore,New Zealand,Australia & Oceania,False
+2434,Night Market - Bay of Plenty Region,Market,Bay of Plenty Region,New Zealand,Australia & Oceania,False
+2435,History Museum - Bay of Plenty Region,Museum,Bay of Plenty Region,New Zealand,Australia & Oceania,False
+2436,Farmers' Market - Bay of Plenty Region,Market,Bay of Plenty Region,New Zealand,Australia & Oceania,False
+2437,History Museum - Bay of Plenty Region,Museum,Bay of Plenty Region,New Zealand,Australia & Oceania,False
+2438,Science Museum - Devonport,Museum,Devonport,New Zealand,Australia & Oceania,False
+2439,Cultural Heritage Center - Devonport,Museum,Devonport,New Zealand,Australia & Oceania,False
+2440,Night Market - Devonport,Market,Devonport,New Zealand,Australia & Oceania,False
+2441,Crystal Bay - Devonport,Beach,Devonport,New Zealand,Australia & Oceania,False
+2442,Sunset Cove - Lae,Beach,Lae,Papua New Guinea,Australia & Oceania,False
+2443,History Museum - Lae,Museum,Lae,Papua New Guinea,Australia & Oceania,False
+2444,Crystal Bay - Lae,Beach,Lae,Papua New Guinea,Australia & Oceania,False
+2445,History Museum - Lae,Museum,Lae,Papua New Guinea,Australia & Oceania,False
+2446,Sacred Shrine - Port Moresby,Temple,Port Moresby,Papua New Guinea,Australia & Oceania,False
+2447,Science Museum - Port Moresby,Museum,Port Moresby,Papua New Guinea,Australia & Oceania,False
+2448,Science Museum - Port Moresby,Museum,Port Moresby,Papua New Guinea,Australia & Oceania,False
+2449,Botanical Garden - Port Moresby,Park,Port Moresby,Papua New Guinea,Australia & Oceania,False
+2450,Golden Sand Beach - Rabaul,Beach,Rabaul,Papua New Guinea,Australia & Oceania,False
+2451,History Museum - Rabaul,Museum,Rabaul,Papua New Guinea,Australia & Oceania,False
+2452,Farmers' Market - Rabaul,Market,Rabaul,Papua New Guinea,Australia & Oceania,False
+2453,Wildlife Reserve - Rabaul,Park,Rabaul,Papua New Guinea,Australia & Oceania,False
+2454,Local Bazaar - Solomon Islands,Market,Solomon Islands,Solomon Islands,Australia & Oceania,False
+2455,Eco Park - Solomon Islands,Park,Solomon Islands,Solomon Islands,Australia & Oceania,False
+2456,Golden Sand Beach - Solomon Islands,Beach,Solomon Islands,Solomon Islands,Australia & Oceania,False
+2457,Cultural Heritage Center - Solomon Islands,Museum,Solomon Islands,Solomon Islands,Australia & Oceania,False
+2458,Sunset Cove - Vava'u Islands,Beach,Vava'u Islands,Tonga,Australia & Oceania,False
+2459,Grand Mosque - Vava'u Islands,Temple,Vava'u Islands,Tonga,Australia & Oceania,False
+2460,Farmers' Market - Vava'u Islands,Market,Vava'u Islands,Tonga,Australia & Oceania,False
+2461,Cultural Heritage Center - Vava'u Islands,Museum,Vava'u Islands,Tonga,Australia & Oceania,False
+2462,Sacred Shrine - South Pacific,Temple,South Pacific,Vanuatu,Australia & Oceania,False
+2463,Cultural Heritage Center - South Pacific,Museum,South Pacific,Vanuatu,Australia & Oceania,False
+2464,Wildlife Reserve - South Pacific,Park,South Pacific,Vanuatu,Australia & Oceania,False
+2465,Cathedral - South Pacific,Temple,South Pacific,Vanuatu,Australia & Oceania,False
+2466,Local Bazaar - Port Vila,Market,Port Vila,Vanuatu,Australia & Oceania,False
+2467,Art Gallery - Port Vila,Museum,Port Vila,Vanuatu,Australia & Oceania,False
+2468,Golden Sand Beach - Port Vila,Beach,Port Vila,Vanuatu,Australia & Oceania,False
+2469,Golden Sand Beach - Port Vila,Beach,Port Vila,Vanuatu,Australia & Oceania,False
+2478,Golden Sand Beach - Vorchdorf,Beach,Vorchdorf,Austria,Europe,False
+2479,Sunset Cove - Vorchdorf,Beach,Vorchdorf,Austria,Europe,False
+2480,Eco Park - Vorchdorf,Park,Vorchdorf,Austria,Europe,False
+2481,Night Market - Vorchdorf,Market,Vorchdorf,Austria,Europe,False
+2482,Eco Park - Wien,Park,Wien,Austria,Europe,False
+2483,Golden Sand Beach - Wien,Beach,Wien,Austria,Europe,False
+2484,Farmers' Market - Wien,Market,Wien,Austria,Europe,False
+2485,Farmers' Market - Wien,Market,Wien,Austria,Europe,False
+2486,Local Bazaar - Bali&Austria,Market,Bali&Austria,Austria,Europe,False
+2487,Sacred Shrine - Bali&Austria,Temple,Bali&Austria,Austria,Europe,False
+2488,Science Museum - Bali&Austria,Museum,Bali&Austria,Austria,Europe,False
+2489,Golden Sand Beach - Bali&Austria,Beach,Bali&Austria,Austria,Europe,False
+2490,Grand Mosque - Mlini,Temple,Mlini,Croatia,Europe,False
+2491,History Museum - Mlini,Museum,Mlini,Croatia,Europe,False
+2492,Night Market - Mlini,Market,Mlini,Croatia,Europe,False
+2493,Golden Sand Beach - Mlini,Beach,Mlini,Croatia,Europe,False
+2494,National Park - Trogir,Park,Trogir,Croatia,Europe,False
+2495,Sunset Cove - Trogir,Beach,Trogir,Croatia,Europe,False
+2496,Art Gallery - Trogir,Museum,Trogir,Croatia,Europe,False
+2497,Science Museum - Trogir,Museum,Trogir,Croatia,Europe,False
+2498,Flea Market - Baska,Market,Baska,Croatia,Europe,False
+2499,Crystal Bay - Baska,Beach,Baska,Croatia,Europe,False
+2500,Art Gallery - Baska,Museum,Baska,Croatia,Europe,False
+2501,Farmers' Market - Baska,Market,Baska,Croatia,Europe,False
+2502,Sunset Cove - South Moravian Region,Beach,South Moravian Region,Czech Republic,Europe,False
+2503,Ancient Temple - South Moravian Region,Temple,South Moravian Region,Czech Republic,Europe,False
+2504,Sunset Cove - South Moravian Region,Beach,South Moravian Region,Czech Republic,Europe,False
+2505,Night Market - South Moravian Region,Market,South Moravian Region,Czech Republic,Europe,False
+2506,Sacred Shrine - Lovosice,Temple,Lovosice,Czech Republic,Europe,False
+2507,Golden Sand Beach - Lovosice,Beach,Lovosice,Czech Republic,Europe,False
+2508,Botanical Garden - Lovosice,Park,Lovosice,Czech Republic,Europe,False
+2509,Flea Market - Lovosice,Market,Lovosice,Czech Republic,Europe,False
+2510,Art Gallery - Marianske Lazne,Museum,Marianske Lazne,Czech Republic,Europe,False
+2511,History Museum - Marianske Lazne,Museum,Marianske Lazne,Czech Republic,Europe,False
+2512,Ancient Temple - Marianske Lazne,Temple,Marianske Lazne,Czech Republic,Europe,False
+2513,Sunset Cove - Marianske Lazne,Beach,Marianske Lazne,Czech Republic,Europe,False
+2514,Night Market - Viimsi,Market,Viimsi,Estonia,Europe,False
+2515,Ancient Temple - Viimsi,Temple,Viimsi,Estonia,Europe,False
+2516,Golden Sand Beach - Viimsi,Beach,Viimsi,Estonia,Europe,False
+2517,Eco Park - Viimsi,Park,Viimsi,Estonia,Europe,False
+2518,Art Gallery - Tartu,Museum,Tartu,Estonia,Europe,False
+2519,Eco Park - Tartu,Park,Tartu,Estonia,Europe,False
+2520,History Museum - Tartu,Museum,Tartu,Estonia,Europe,False
+2521,Ancient Temple - Tartu,Temple,Tartu,Estonia,Europe,False
+2522,Local Bazaar - estonia,Market,estonia,Estonia,Europe,False
+2523,Ancient Temple - estonia,Temple,estonia,Estonia,Europe,False
+2524,Sacred Shrine - estonia,Temple,estonia,Estonia,Europe,False
+2525,Ancient Temple - estonia,Temple,estonia,Estonia,Europe,False
+2526,Grand Mosque - Wasserburg am Inn,Temple,Wasserburg am Inn,Germany,Europe,False
+2527,Farmers' Market - Wasserburg am Inn,Market,Wasserburg am Inn,Germany,Europe,False
+2528,Grand Mosque - Wasserburg am Inn,Temple,Wasserburg am Inn,Germany,Europe,False
+2529,Cultural Heritage Center - Wasserburg am Inn,Museum,Wasserburg am Inn,Germany,Europe,False
+2530,Art Gallery - Giessen,Museum,Giessen,Germany,Europe,False
+2531,Golden Sand Beach - Giessen,Beach,Giessen,Germany,Europe,False
+2532,Art Gallery - Giessen,Museum,Giessen,Germany,Europe,False
+2533,Eco Park - Giessen,Park,Giessen,Germany,Europe,False
+2534,Cultural Heritage Center - Bad Neuenahr-Ahrweiler,Museum,Bad Neuenahr-Ahrweiler,Germany,Europe,False
+2535,Grand Mosque - Bad Neuenahr-Ahrweiler,Temple,Bad Neuenahr-Ahrweiler,Germany,Europe,False
+2536,Botanical Garden - Bad Neuenahr-Ahrweiler,Park,Bad Neuenahr-Ahrweiler,Germany,Europe,False
+2537,Art Gallery - Bad Neuenahr-Ahrweiler,Museum,Bad Neuenahr-Ahrweiler,Germany,Europe,False
+2538,Paradise Beach - Balatonfured,Beach,Balatonfured,Hungary,Europe,False
+2539,Night Market - Balatonfured,Market,Balatonfured,Hungary,Europe,False
+2540,Eco Park - Balatonfured,Park,Balatonfured,Hungary,Europe,False
+2541,Grand Mosque - Balatonfured,Temple,Balatonfured,Hungary,Europe,False
+2542,History Museum - Sarvar,Museum,Sarvar,Hungary,Europe,False
+2543,History Museum - Sarvar,Museum,Sarvar,Hungary,Europe,False
+2544,History Museum - Sarvar,Museum,Sarvar,Hungary,Europe,False
+2545,National Park - Sarvar,Park,Sarvar,Hungary,Europe,False
+2546,Flea Market - Miskolc,Market,Miskolc,Hungary,Europe,False
+2547,Sacred Shrine - Miskolc,Temple,Miskolc,Hungary,Europe,False
+2548,Eco Park - Miskolc,Park,Miskolc,Hungary,Europe,False
+2549,History Museum - Miskolc,Museum,Miskolc,Hungary,Europe,False
+2550,Art Gallery - Dreilini,Museum,Dreilini,Latvia,Europe,False
+2551,Farmers' Market - Dreilini,Market,Dreilini,Latvia,Europe,False
+2552,Paradise Beach - Dreilini,Beach,Dreilini,Latvia,Europe,False
+2553,National Park - Dreilini,Park,Dreilini,Latvia,Europe,False
+2554,Golden Sand Beach - Jelgava,Beach,Jelgava,Latvia,Europe,False
+2555,Cathedral - Jelgava,Temple,Jelgava,Latvia,Europe,False
+2556,Botanical Garden - Jelgava,Park,Jelgava,Latvia,Europe,False
+2557,Botanical Garden - Jelgava,Park,Jelgava,Latvia,Europe,False
+2558,Wildlife Reserve - Ventspils,Park,Ventspils,Latvia,Europe,False
+2559,National Park - Ventspils,Park,Ventspils,Latvia,Europe,False
+2560,History Museum - Ventspils,Museum,Ventspils,Latvia,Europe,False
+2561,Wildlife Reserve - Ventspils,Park,Ventspils,Latvia,Europe,False
+2562,National Park - Vilnius,Park,Vilnius,Lithuania,Europe,False
+2563,National Park - Vilnius,Park,Vilnius,Lithuania,Europe,False
+2564,Golden Sand Beach - Vilnius,Beach,Vilnius,Lithuania,Europe,False
+2565,Ancient Temple - Vilnius,Temple,Vilnius,Lithuania,Europe,False
+2566,Eco Park - Gargzdai,Park,Gargzdai,Lithuania,Europe,False
+2567,Cultural Heritage Center - Gargzdai,Museum,Gargzdai,Lithuania,Europe,False
+2568,Farmers' Market - Gargzdai,Market,Gargzdai,Lithuania,Europe,False
+2569,Eco Park - Gargzdai,Park,Gargzdai,Lithuania,Europe,False
+2570,Night Market - Klaipeda,Market,Klaipeda,Lithuania,Europe,False
+2571,Local Bazaar - Klaipeda,Market,Klaipeda,Lithuania,Europe,False
+2572,Sacred Shrine - Klaipeda,Temple,Klaipeda,Lithuania,Europe,False
+2573,Cathedral - Klaipeda,Temple,Klaipeda,Lithuania,Europe,False
+2574,Botanical Garden - Kehlen,Park,Kehlen,Luxembourg,Europe,False
+2575,History Museum - Kehlen,Museum,Kehlen,Luxembourg,Europe,False
+2576,History Museum - Kehlen,Museum,Kehlen,Luxembourg,Europe,False
+2577,Golden Sand Beach - Kehlen,Beach,Kehlen,Luxembourg,Europe,False
+2578,Farmers' Market - Luxembourg District,Market,Luxembourg District,Luxembourg,Europe,False
+2579,Sunset Cove - Luxembourg District,Beach,Luxembourg District,Luxembourg,Europe,False
+2580,Farmers' Market - Luxembourg District,Market,Luxembourg District,Luxembourg,Europe,False
+2581,Local Bazaar - Luxembourg District,Market,Luxembourg District,Luxembourg,Europe,False
+2582,Eco Park - Kayl,Park,Kayl,Luxembourg,Europe,False
+2583,Cultural Heritage Center - Kayl,Museum,Kayl,Luxembourg,Europe,False
+2584,National Park - Kayl,Park,Kayl,Luxembourg,Europe,False
+2585,Grand Mosque - Kayl,Temple,Kayl,Luxembourg,Europe,False
+2586,Ancient Temple - Olsztyn,Temple,Olsztyn,Poland,Europe,False
+2587,Science Museum - Olsztyn,Museum,Olsztyn,Poland,Europe,False
+2588,Science Museum - Olsztyn,Museum,Olsztyn,Poland,Europe,False
+2589,Botanical Garden - Olsztyn,Park,Olsztyn,Poland,Europe,False
+2590,Golden Sand Beach - Lodz,Beach,Lodz,Poland,Europe,False
+2591,Cathedral - Lodz,Temple,Lodz,Poland,Europe,False
+2592,Flea Market - Lodz,Market,Lodz,Poland,Europe,False
+2593,Sacred Shrine - Lodz,Temple,Lodz,Poland,Europe,False
+2594,Botanical Garden - Krakow,Park,Krakow,Poland,Europe,False
+2595,Local Bazaar - Krakow,Market,Krakow,Poland,Europe,False
+2596,Local Bazaar - Krakow,Market,Krakow,Poland,Europe,False
+2597,Cathedral - Krakow,Temple,Krakow,Poland,Europe,False
+2598,Wildlife Reserve - Targu Mures,Park,Targu Mures,Romania,Europe,False
+2599,Paradise Beach - Targu Mures,Beach,Targu Mures,Romania,Europe,False
+2600,Botanical Garden - Targu Mures,Park,Targu Mures,Romania,Europe,False
+2601,Wildlife Reserve - Targu Mures,Park,Targu Mures,Romania,Europe,False
+2602,Wildlife Reserve - Ghimbav,Park,Ghimbav,Romania,Europe,False
+2603,Ancient Temple - Ghimbav,Temple,Ghimbav,Romania,Europe,False
+2604,National Park - Ghimbav,Park,Ghimbav,Romania,Europe,False
+2605,Golden Sand Beach - Ghimbav,Beach,Ghimbav,Romania,Europe,False
+2606,Night Market - Romania,Market,Romania,Romania,Europe,False
+2607,Flea Market - Romania,Market,Romania,Romania,Europe,False
+2608,National Park - Romania,Park,Romania,Romania,Europe,False
+2609,Crystal Bay - Romania,Beach,Romania,Romania,Europe,False
+2610,Crystal Bay - Belgrade,Beach,Belgrade,Serbia,Europe,False
+2611,Science Museum - Belgrade,Museum,Belgrade,Serbia,Europe,False
+2612,Farmers' Market - Belgrade,Market,Belgrade,Serbia,Europe,False
+2613,Science Museum - Belgrade,Museum,Belgrade,Serbia,Europe,False
+2614,National Park - Kragujevac,Park,Kragujevac,Serbia,Europe,False
+2615,Night Market - Kragujevac,Market,Kragujevac,Serbia,Europe,False
+2616,Local Bazaar - Kragujevac,Market,Kragujevac,Serbia,Europe,False
+2617,Cultural Heritage Center - Kragujevac,Museum,Kragujevac,Serbia,Europe,False
+2618,Sacred Shrine - Serbia,Temple,Serbia,Serbia,Europe,False
+2619,Botanical Garden - Serbia,Park,Serbia,Serbia,Europe,False
+2620,Golden Sand Beach - Serbia,Beach,Serbia,Serbia,Europe,False
+2621,Farmers' Market - Serbia,Market,Serbia,Serbia,Europe,False
+2622,Eco Park - Bratislava,Park,Bratislava,Slovakia,Europe,False
+2623,Art Gallery - Bratislava,Museum,Bratislava,Slovakia,Europe,False
+2624,Science Museum - Bratislava,Museum,Bratislava,Slovakia,Europe,False
+2625,Eco Park - Bratislava,Park,Bratislava,Slovakia,Europe,False
+2626,Sunset Cove - Limbach,Beach,Limbach,Slovakia,Europe,False
+2627,Local Bazaar - Limbach,Market,Limbach,Slovakia,Europe,False
+2628,Sunset Cove - Limbach,Beach,Limbach,Slovakia,Europe,False
+2629,Grand Mosque - Limbach,Temple,Limbach,Slovakia,Europe,False
+2630,Ancient Temple - Senec,Temple,Senec,Slovakia,Europe,False
+2631,Botanical Garden - Senec,Park,Senec,Slovakia,Europe,False
+2632,Night Market - Senec,Market,Senec,Slovakia,Europe,False
+2633,Botanical Garden - Senec,Park,Senec,Slovakia,Europe,False
+2634,Science Museum - Prebold,Museum,Prebold,Slovenia,Europe,False
+2635,Botanical Garden - Prebold,Park,Prebold,Slovenia,Europe,False
+2636,History Museum - Prebold,Museum,Prebold,Slovenia,Europe,False
+2637,Art Gallery - Prebold,Museum,Prebold,Slovenia,Europe,False
+2638,Golden Sand Beach - Logatec,Beach,Logatec,Slovenia,Europe,False
+2639,Crystal Bay - Logatec,Beach,Logatec,Slovenia,Europe,False
+2640,Golden Sand Beach - Logatec,Beach,Logatec,Slovenia,Europe,False
+2641,Art Gallery - Logatec,Museum,Logatec,Slovenia,Europe,False
+2642,Golden Sand Beach - Branik,Beach,Branik,Slovenia,Europe,False
+2643,Eco Park - Branik,Park,Branik,Slovenia,Europe,False
+2644,Flea Market - Branik,Market,Branik,Slovenia,Europe,False
+2645,Cultural Heritage Center - Branik,Museum,Branik,Slovenia,Europe,False
+2646,Golden Sand Beach - Canton of Basel,Beach,Canton of Basel,Switzerland,Europe,False
+2647,Cathedral - Canton of Basel,Temple,Canton of Basel,Switzerland,Europe,False
+2648,Art Gallery - Canton of Basel,Museum,Canton of Basel,Switzerland,Europe,False
+2649,Flea Market - Canton of Basel,Market,Canton of Basel,Switzerland,Europe,False
+2650,Farmers' Market - Klosters,Market,Klosters,Switzerland,Europe,False
+2651,Local Bazaar - Klosters,Market,Klosters,Switzerland,Europe,False
+2652,Cultural Heritage Center - Klosters,Museum,Klosters,Switzerland,Europe,False
+2653,Grand Mosque - Klosters,Temple,Klosters,Switzerland,Europe,False
+2654,Sunset Cove - Langenthal,Beach,Langenthal,Switzerland,Europe,False
+2655,Paradise Beach - Langenthal,Beach,Langenthal,Switzerland,Europe,False
+2656,Ancient Temple - Langenthal,Temple,Langenthal,Switzerland,Europe,False
+2657,Farmers' Market - Langenthal,Market,Langenthal,Switzerland,Europe,False
+2658,Flea Market - Baku,Market,Baku,Azerbaijan,Europe,False
+2659,Art Gallery - Baku,Museum,Baku,Azerbaijan,Europe,False
+2660,History Museum - Baku,Museum,Baku,Azerbaijan,Europe,False
+2661,National Park - Baku,Park,Baku,Azerbaijan,Europe,False
+2662,Botanical Garden - Azerbaijan,Park,Azerbaijan,Azerbaijan,Europe,False
+2663,National Park - Azerbaijan,Park,Azerbaijan,Azerbaijan,Europe,False
+2664,Sacred Shrine - Azerbaijan,Temple,Azerbaijan,Azerbaijan,Europe,False
+2665,Local Bazaar - Azerbaijan,Market,Azerbaijan,Azerbaijan,Europe,False
+2666,Flea Market - Minsk Region,Market,Minsk Region,Belarus,Europe,False
+2667,Wildlife Reserve - Minsk Region,Park,Minsk Region,Belarus,Europe,False
+2668,National Park - Minsk Region,Park,Minsk Region,Belarus,Europe,False
+2669,Ancient Temple - Minsk Region,Temple,Minsk Region,Belarus,Europe,False
+2670,Ancient Temple - Minsk,Temple,Minsk,Belarus,Europe,False
+2671,Farmers' Market - Minsk,Market,Minsk,Belarus,Europe,False
+2672,Eco Park - Minsk,Park,Minsk,Belarus,Europe,False
+2673,Sunset Cove - Minsk,Beach,Minsk,Belarus,Europe,False
+2674,National Park - Duluth,Park,Duluth,Georgia,Europe,False
+2675,Cathedral - Duluth,Temple,Duluth,Georgia,Europe,False
+2676,Eco Park - Duluth,Park,Duluth,Georgia,Europe,False
+2677,Golden Sand Beach - Duluth,Beach,Duluth,Georgia,Europe,False
+2678,Ancient Temple - Tbilisi,Temple,Tbilisi,Georgia,Europe,False
+2679,Night Market - Tbilisi,Market,Tbilisi,Georgia,Europe,False
+2680,Local Bazaar - Tbilisi,Market,Tbilisi,Georgia,Europe,False
+2681,History Museum - Tbilisi,Museum,Tbilisi,Georgia,Europe,False
+2682,Flea Market - Decatur,Market,Decatur,Georgia,Europe,False
+2683,Local Bazaar - Decatur,Market,Decatur,Georgia,Europe,False
+2684,Flea Market - Decatur,Market,Decatur,Georgia,Europe,False
+2685,Cultural Heritage Center - Decatur,Museum,Decatur,Georgia,Europe,False
+2686,Wildlife Reserve - Novosibirsk,Park,Novosibirsk,Russia,Europe,False
+2687,Night Market - Novosibirsk,Market,Novosibirsk,Russia,Europe,False
+2688,Cathedral - Novosibirsk,Temple,Novosibirsk,Russia,Europe,False
+2689,Grand Mosque - Novosibirsk,Temple,Novosibirsk,Russia,Europe,False
+2690,Science Museum - Khabarovsk,Museum,Khabarovsk,Russia,Europe,False
+2691,Night Market - Khabarovsk,Market,Khabarovsk,Russia,Europe,False
+2692,Golden Sand Beach - Khabarovsk,Beach,Khabarovsk,Russia,Europe,False
+2693,Botanical Garden - Khabarovsk,Park,Khabarovsk,Russia,Europe,False
+2694,Night Market - Goryachy Klyuch,Market,Goryachy Klyuch,Russia,Europe,False
+2695,Cultural Heritage Center - Goryachy Klyuch,Museum,Goryachy Klyuch,Russia,Europe,False
+2696,Cultural Heritage Center - Goryachy Klyuch,Museum,Goryachy Klyuch,Russia,Europe,False
+2697,Cultural Heritage Center - Goryachy Klyuch,Museum,Goryachy Klyuch,Russia,Europe,False
+2698,Crystal Bay - Ukraine,Beach,Ukraine,Ukraine,Europe,False
+2699,Crystal Bay - Ukraine,Beach,Ukraine,Ukraine,Europe,False
+2700,Paradise Beach - Ukraine,Beach,Ukraine,Ukraine,Europe,False
+2701,Local Bazaar - Ukraine,Market,Ukraine,Ukraine,Europe,False
+2702,National Park - Rivne,Park,Rivne,Ukraine,Europe,False
+2703,Art Gallery - Rivne,Museum,Rivne,Ukraine,Europe,False
+2704,History Museum - Rivne,Museum,Rivne,Ukraine,Europe,False
+2705,Sunset Cove - Rivne,Beach,Rivne,Ukraine,Europe,False
+2706,Cathedral - Dnipro,Temple,Dnipro,Ukraine,Europe,False
+2707,Wildlife Reserve - Dnipro,Park,Dnipro,Ukraine,Europe,False
+2708,Botanical Garden - Dnipro,Park,Dnipro,Ukraine,Europe,False
+2709,Art Gallery - Dnipro,Museum,Dnipro,Ukraine,Europe,False
+2710,Grand Mosque - Horsens,Temple,Horsens,Denmark,Europe,False
+2711,Art Gallery - Horsens,Museum,Horsens,Denmark,Europe,False
+2712,Wildlife Reserve - Horsens,Park,Horsens,Denmark,Europe,False
+2713,Wildlife Reserve - Horsens,Park,Horsens,Denmark,Europe,False
+2714,Local Bazaar - Frederikssund,Market,Frederikssund,Denmark,Europe,False
+2715,Local Bazaar - Frederikssund,Market,Frederikssund,Denmark,Europe,False
+2716,Golden Sand Beach - Frederikssund,Beach,Frederikssund,Denmark,Europe,False
+2717,Flea Market - Frederikssund,Market,Frederikssund,Denmark,Europe,False
+2718,Flea Market - Middelfart,Market,Middelfart,Denmark,Europe,False
+2719,Wildlife Reserve - Middelfart,Park,Middelfart,Denmark,Europe,False
+2720,Botanical Garden - Middelfart,Park,Middelfart,Denmark,Europe,False
+2721,History Museum - Middelfart,Museum,Middelfart,Denmark,Europe,False
+2722,Cultural Heritage Center - Nokia,Museum,Nokia,Finland,Europe,False
+2723,Flea Market - Nokia,Market,Nokia,Finland,Europe,False
+2724,National Park - Nokia,Park,Nokia,Finland,Europe,False
+2725,Sunset Cove - Nokia,Beach,Nokia,Finland,Europe,False
+2726,Art Gallery - Kuopio,Museum,Kuopio,Finland,Europe,False
+2727,Cultural Heritage Center - Kuopio,Museum,Kuopio,Finland,Europe,False
+2728,National Park - Kuopio,Park,Kuopio,Finland,Europe,False
+2729,Sacred Shrine - Kuopio,Temple,Kuopio,Finland,Europe,False
+2730,Farmers' Market - Juuma,Market,Juuma,Finland,Europe,False
+2731,Cathedral - Juuma,Temple,Juuma,Finland,Europe,False
+2732,Sunset Cove - Juuma,Beach,Juuma,Finland,Europe,False
+2733,Wildlife Reserve - Juuma,Park,Juuma,Finland,Europe,False
+2734,Cathedral - Seltjarnarnes,Temple,Seltjarnarnes,Iceland,Europe,False
+2735,History Museum - Seltjarnarnes,Museum,Seltjarnarnes,Iceland,Europe,False
+2736,Flea Market - Seltjarnarnes,Market,Seltjarnarnes,Iceland,Europe,False
+2737,Golden Sand Beach - Seltjarnarnes,Beach,Seltjarnarnes,Iceland,Europe,False
+2738,National Park - ReykjavÃ­k,Park,ReykjavÃ­k,Iceland,Europe,False
+2739,Night Market - ReykjavÃ­k,Market,ReykjavÃ­k,Iceland,Europe,False
+2740,Crystal Bay - ReykjavÃ­k,Beach,ReykjavÃ­k,Iceland,Europe,False
+2741,Art Gallery - ReykjavÃ­k,Museum,ReykjavÃ­k,Iceland,Europe,False
+2742,Science Museum - Akranes,Museum,Akranes,Iceland,Europe,False
+2743,Night Market - Akranes,Market,Akranes,Iceland,Europe,False
+2744,Eco Park - Akranes,Park,Akranes,Iceland,Europe,False
+2745,Botanical Garden - Akranes,Park,Akranes,Iceland,Europe,False
+2746,National Park - Bekkjarvik,Park,Bekkjarvik,Norway,Europe,False
+2747,Crystal Bay - Bekkjarvik,Beach,Bekkjarvik,Norway,Europe,False
+2748,Eco Park - Bekkjarvik,Park,Bekkjarvik,Norway,Europe,False
+2749,Art Gallery - Bekkjarvik,Museum,Bekkjarvik,Norway,Europe,False
+2750,Ancient Temple - Longyearbyen,Temple,Longyearbyen,Norway,Europe,False
+2751,Paradise Beach - Longyearbyen,Beach,Longyearbyen,Norway,Europe,False
+2752,Paradise Beach - Longyearbyen,Beach,Longyearbyen,Norway,Europe,False
+2753,Farmers' Market - Longyearbyen,Market,Longyearbyen,Norway,Europe,False
+2754,Art Gallery - Eidsvoll,Museum,Eidsvoll,Norway,Europe,False
+2755,National Park - Eidsvoll,Park,Eidsvoll,Norway,Europe,False
+2756,Golden Sand Beach - Eidsvoll,Beach,Eidsvoll,Norway,Europe,False
+2757,Flea Market - Eidsvoll,Market,Eidsvoll,Norway,Europe,False
+2758,Crystal Bay - Tyreso,Beach,Tyreso,Sweden,Europe,False
+2759,National Park - Tyreso,Park,Tyreso,Sweden,Europe,False
+2760,Botanical Garden - Tyreso,Park,Tyreso,Sweden,Europe,False
+2761,Cultural Heritage Center - Tyreso,Museum,Tyreso,Sweden,Europe,False
+2762,Golden Sand Beach - Akersberga,Beach,Akersberga,Sweden,Europe,False
+2763,Wildlife Reserve - Akersberga,Park,Akersberga,Sweden,Europe,False
+2764,Cultural Heritage Center - Akersberga,Museum,Akersberga,Sweden,Europe,False
+2765,National Park - Akersberga,Park,Akersberga,Sweden,Europe,False
+2766,Flea Market - Sollentuna,Market,Sollentuna,Sweden,Europe,False
+2767,Flea Market - Sollentuna,Market,Sollentuna,Sweden,Europe,False
+2768,Night Market - Sollentuna,Market,Sollentuna,Sweden,Europe,False
+2769,Ancient Temple - Sollentuna,Temple,Sollentuna,Sweden,Europe,False
+2770,History Museum - Durres,Museum,Durres,Albania,Europe,False
+2771,Night Market - Durres,Market,Durres,Albania,Europe,False
+2772,Cultural Heritage Center - Durres,Museum,Durres,Albania,Europe,False
+2773,Art Gallery - Durres,Museum,Durres,Albania,Europe,False
+2774,Golden Sand Beach - Tirana,Beach,Tirana,Albania,Europe,False
+2775,Cultural Heritage Center - Tirana,Museum,Tirana,Albania,Europe,False
+2776,Sunset Cove - Tirana,Beach,Tirana,Albania,Europe,False
+2777,History Museum - Tirana,Museum,Tirana,Albania,Europe,False
+2778,Local Bazaar - Albany,Market,Albany,Albania,Europe,False
+2779,Wildlife Reserve - Albany,Park,Albany,Albania,Europe,False
+2780,Local Bazaar - Albany,Market,Albany,Albania,Europe,False
+2781,National Park - Albany,Park,Albany,Albania,Europe,False
+2782,Science Museum - Banja Luka,Museum,Banja Luka,Bosnia and Herzegovina,Europe,False
+2783,Art Gallery - Banja Luka,Museum,Banja Luka,Bosnia and Herzegovina,Europe,False
+2784,Grand Mosque - Banja Luka,Temple,Banja Luka,Bosnia and Herzegovina,Europe,False
+2785,Ancient Temple - Banja Luka,Temple,Banja Luka,Bosnia and Herzegovina,Europe,False
+2786,Wildlife Reserve - Gradacac,Park,Gradacac,Bosnia and Herzegovina,Europe,False
+2787,Sacred Shrine - Gradacac,Temple,Gradacac,Bosnia and Herzegovina,Europe,False
+2788,Flea Market - Gradacac,Market,Gradacac,Bosnia and Herzegovina,Europe,False
+2789,Sunset Cove - Gradacac,Beach,Gradacac,Bosnia and Herzegovina,Europe,False
+2790,Crystal Bay - Visoko,Beach,Visoko,Bosnia and Herzegovina,Europe,False
+2791,Grand Mosque - Visoko,Temple,Visoko,Bosnia and Herzegovina,Europe,False
+2792,Local Bazaar - Visoko,Market,Visoko,Bosnia and Herzegovina,Europe,False
+2793,Eco Park - Visoko,Park,Visoko,Bosnia and Herzegovina,Europe,False
+2794,Science Museum - Varna,Museum,Varna,Bulgaria,Europe,False
+2795,Local Bazaar - Varna,Market,Varna,Bulgaria,Europe,False
+2796,Cultural Heritage Center - Varna,Museum,Varna,Bulgaria,Europe,False
+2797,Flea Market - Varna,Market,Varna,Bulgaria,Europe,False
+2798,History Museum - Sofia Region,Museum,Sofia Region,Bulgaria,Europe,False
+2799,Art Gallery - Sofia Region,Museum,Sofia Region,Bulgaria,Europe,False
+2800,History Museum - Sofia Region,Museum,Sofia Region,Bulgaria,Europe,False
+2801,Art Gallery - Sofia Region,Museum,Sofia Region,Bulgaria,Europe,False
+2802,Art Gallery - Bulgaria,Museum,Bulgaria,Bulgaria,Europe,False
+2803,Paradise Beach - Bulgaria,Beach,Bulgaria,Bulgaria,Europe,False
+2804,Crystal Bay - Bulgaria,Beach,Bulgaria,Bulgaria,Europe,False
+2805,Farmers' Market - Bulgaria,Market,Bulgaria,Bulgaria,Europe,False
+2806,National Park - Ouranoupolis,Park,Ouranoupolis,Greece,Europe,False
+2807,History Museum - Ouranoupolis,Museum,Ouranoupolis,Greece,Europe,False
+2808,Golden Sand Beach - Ouranoupolis,Beach,Ouranoupolis,Greece,Europe,False
+2809,Flea Market - Ouranoupolis,Market,Ouranoupolis,Greece,Europe,False
+2810,Farmers' Market - Syvota,Market,Syvota,Greece,Europe,False
+2811,Sunset Cove - Syvota,Beach,Syvota,Greece,Europe,False
+2812,Wildlife Reserve - Syvota,Park,Syvota,Greece,Europe,False
+2813,History Museum - Syvota,Museum,Syvota,Greece,Europe,False
+2814,Science Museum - Orestiada,Museum,Orestiada,Greece,Europe,False
+2815,History Museum - Orestiada,Museum,Orestiada,Greece,Europe,False
+2816,Night Market - Orestiada,Market,Orestiada,Greece,Europe,False
+2817,Sacred Shrine - Orestiada,Temple,Orestiada,Greece,Europe,False
+2818,Wildlife Reserve - Piano di Sorrento,Park,Piano di Sorrento,Italy,Europe,False
+2819,History Museum - Piano di Sorrento,Museum,Piano di Sorrento,Italy,Europe,False
+2820,Wildlife Reserve - Piano di Sorrento,Park,Piano di Sorrento,Italy,Europe,False
+2821,Night Market - Piano di Sorrento,Market,Piano di Sorrento,Italy,Europe,False
+2822,Botanical Garden - Marina di Carrara,Park,Marina di Carrara,Italy,Europe,False
+2823,Sacred Shrine - Marina di Carrara,Temple,Marina di Carrara,Italy,Europe,False
+2824,Botanical Garden - Marina di Carrara,Park,Marina di Carrara,Italy,Europe,False
+2825,Art Gallery - Marina di Carrara,Museum,Marina di Carrara,Italy,Europe,False
+2826,Sunset Cove - Monza,Beach,Monza,Italy,Europe,False
+2827,National Park - Monza,Park,Monza,Italy,Europe,False
+2828,Eco Park - Monza,Park,Monza,Italy,Europe,False
+2829,Sacred Shrine - Monza,Temple,Monza,Italy,Europe,False
+2830,Wildlife Reserve - Paola,Park,Paola,Malta,Europe,False
+2831,Paradise Beach - Paola,Beach,Paola,Malta,Europe,False
+2832,Science Museum - Paola,Museum,Paola,Malta,Europe,False
+2833,Cathedral - Paola,Temple,Paola,Malta,Europe,False
+2834,Cultural Heritage Center - Marsaxlokk,Museum,Marsaxlokk,Malta,Europe,False
+2835,Cultural Heritage Center - Marsaxlokk,Museum,Marsaxlokk,Malta,Europe,False
+2836,Sacred Shrine - Marsaxlokk,Temple,Marsaxlokk,Malta,Europe,False
+2837,Golden Sand Beach - Marsaxlokk,Beach,Marsaxlokk,Malta,Europe,False
+2838,Sacred Shrine - Attard,Temple,Attard,Malta,Europe,False
+2839,National Park - Attard,Park,Attard,Malta,Europe,False
+2840,Crystal Bay - Attard,Beach,Attard,Malta,Europe,False
+2841,History Museum - Attard,Museum,Attard,Malta,Europe,False
+2842,Wildlife Reserve - Moldova,Park,Moldova,Moldova,Europe,False
+2843,Sacred Shrine - Moldova,Temple,Moldova,Moldova,Europe,False
+2844,Cultural Heritage Center - Moldova,Museum,Moldova,Moldova,Europe,False
+2845,Paradise Beach - Moldova,Beach,Moldova,Moldova,Europe,False
+2846,Local Bazaar - Chisinau,Market,Chisinau,Moldova,Europe,False
+2847,Night Market - Chisinau,Market,Chisinau,Moldova,Europe,False
+2848,Paradise Beach - Chisinau,Beach,Chisinau,Moldova,Europe,False
+2849,Farmers' Market - Chisinau,Market,Chisinau,Moldova,Europe,False
+2850,Sacred Shrine - Tivat,Temple,Tivat,Montenegro,Europe,False
+2851,Cathedral - Tivat,Temple,Tivat,Montenegro,Europe,False
+2852,Farmers' Market - Tivat,Market,Tivat,Montenegro,Europe,False
+2853,Cultural Heritage Center - Tivat,Museum,Tivat,Montenegro,Europe,False
+2854,Ancient Temple - Montenegro,Temple,Montenegro,Montenegro,Europe,False
+2855,Paradise Beach - Montenegro,Beach,Montenegro,Montenegro,Europe,False
+2856,Golden Sand Beach - Montenegro,Beach,Montenegro,Montenegro,Europe,False
+2857,Botanical Garden - Montenegro,Park,Montenegro,Montenegro,Europe,False
+2858,Art Gallery - Albufeira,Museum,Albufeira,Portugal,Europe,False
+2859,Sacred Shrine - Albufeira,Temple,Albufeira,Portugal,Europe,False
+2860,Botanical Garden - Albufeira,Park,Albufeira,Portugal,Europe,False
+2861,Crystal Bay - Albufeira,Beach,Albufeira,Portugal,Europe,False
+2862,History Museum - Ansiao,Museum,Ansiao,Portugal,Europe,False
+2863,Crystal Bay - Ansiao,Beach,Ansiao,Portugal,Europe,False
+2864,Paradise Beach - Ansiao,Beach,Ansiao,Portugal,Europe,False
+2865,Ancient Temple - Ansiao,Temple,Ansiao,Portugal,Europe,False
+2866,Grand Mosque - Joao do Estoril,Temple,Joao do Estoril,Portugal,Europe,False
+2867,Cultural Heritage Center - Joao do Estoril,Museum,Joao do Estoril,Portugal,Europe,False
+2868,Ancient Temple - Joao do Estoril,Temple,Joao do Estoril,Portugal,Europe,False
+2869,Sunset Cove - Joao do Estoril,Beach,Joao do Estoril,Portugal,Europe,False
+2870,Farmers' Market - Bitola,Market,Bitola,Republic of North Macedonia,Europe,False
+2871,Ancient Temple - Bitola,Temple,Bitola,Republic of North Macedonia,Europe,False
+2872,Sunset Cove - Bitola,Beach,Bitola,Republic of North Macedonia,Europe,False
+2873,Paradise Beach - Bitola,Beach,Bitola,Republic of North Macedonia,Europe,False
+2874,Local Bazaar - Kavadarci,Market,Kavadarci,Republic of North Macedonia,Europe,False
+2875,Cultural Heritage Center - Kavadarci,Museum,Kavadarci,Republic of North Macedonia,Europe,False
+2876,Cathedral - Kavadarci,Temple,Kavadarci,Republic of North Macedonia,Europe,False
+2877,National Park - Kavadarci,Park,Kavadarci,Republic of North Macedonia,Europe,False
+2878,Botanical Garden - Skopje,Park,Skopje,Republic of North Macedonia,Europe,False
+2879,Sunset Cove - Skopje,Beach,Skopje,Republic of North Macedonia,Europe,False
+2880,Cathedral - Skopje,Temple,Skopje,Republic of North Macedonia,Europe,False
+2881,Crystal Bay - Skopje,Beach,Skopje,Republic of North Macedonia,Europe,False
+2882,Wildlife Reserve - Ondara,Park,Ondara,Spain,Europe,False
+2883,Farmers' Market - Ondara,Market,Ondara,Spain,Europe,False
+2884,Art Gallery - Ondara,Museum,Ondara,Spain,Europe,False
+2885,Golden Sand Beach - Ondara,Beach,Ondara,Spain,Europe,False
+2886,Local Bazaar - Las Virtudes,Market,Las Virtudes,Spain,Europe,False
+2887,Local Bazaar - Las Virtudes,Market,Las Virtudes,Spain,Europe,False
+2888,Farmers' Market - Las Virtudes,Market,Las Virtudes,Spain,Europe,False
+2889,Grand Mosque - Las Virtudes,Temple,Las Virtudes,Spain,Europe,False
+2890,Ancient Temple - Manresa,Temple,Manresa,Spain,Europe,False
+2891,Grand Mosque - Manresa,Temple,Manresa,Spain,Europe,False
+2892,National Park - Manresa,Park,Manresa,Spain,Europe,False
+2893,National Park - Manresa,Park,Manresa,Spain,Europe,False
+2894,Botanical Garden - Westerlo,Park,Westerlo,Belgium,Europe,False
+2895,Sacred Shrine - Westerlo,Temple,Westerlo,Belgium,Europe,False
+2896,Night Market - Westerlo,Market,Westerlo,Belgium,Europe,False
+2897,Wildlife Reserve - Westerlo,Park,Westerlo,Belgium,Europe,False
+2898,Farmers' Market - Breendonk,Market,Breendonk,Belgium,Europe,False
+2899,Art Gallery - Breendonk,Museum,Breendonk,Belgium,Europe,False
+2900,Ancient Temple - Breendonk,Temple,Breendonk,Belgium,Europe,False
+2901,Science Museum - Breendonk,Museum,Breendonk,Belgium,Europe,False
+2902,Eco Park - Maldegem,Park,Maldegem,Belgium,Europe,False
+2903,National Park - Maldegem,Park,Maldegem,Belgium,Europe,False
+2904,National Park - Maldegem,Park,Maldegem,Belgium,Europe,False
+2905,Ancient Temple - Maldegem,Temple,Maldegem,Belgium,Europe,False
+2906,Sacred Shrine - Les Avenieres,Temple,Les Avenieres,France,Europe,False
+2907,Sunset Cove - Les Avenieres,Beach,Les Avenieres,France,Europe,False
+2908,Crystal Bay - Les Avenieres,Beach,Les Avenieres,France,Europe,False
+2909,Science Museum - Les Avenieres,Museum,Les Avenieres,France,Europe,False
+2910,Sunset Cove - Argentine,Beach,Argentine,France,Europe,False
+2911,Paradise Beach - Argentine,Beach,Argentine,France,Europe,False
+2912,Ancient Temple - Argentine,Temple,Argentine,France,Europe,False
+2913,Sunset Cove - Argentine,Beach,Argentine,France,Europe,False
+2914,Golden Sand Beach - St.-Thibault-des-vignes,Beach,St.-Thibault-des-vignes,France,Europe,False
+2915,Local Bazaar - St.-Thibault-des-vignes,Market,St.-Thibault-des-vignes,France,Europe,False
+2916,Grand Mosque - St.-Thibault-des-vignes,Temple,St.-Thibault-des-vignes,France,Europe,False
+2917,Golden Sand Beach - St.-Thibault-des-vignes,Beach,St.-Thibault-des-vignes,France,Europe,False
+2918,Cultural Heritage Center - Ardee,Museum,Ardee,Ireland,Europe,False
+2919,History Museum - Ardee,Museum,Ardee,Ireland,Europe,False
+2920,National Park - Ardee,Park,Ardee,Ireland,Europe,False
+2921,Sacred Shrine - Ardee,Temple,Ardee,Ireland,Europe,False
+2922,Farmers' Market - Cavan,Market,Cavan,Ireland,Europe,False
+2923,Flea Market - Cavan,Market,Cavan,Ireland,Europe,False
+2924,Flea Market - Cavan,Market,Cavan,Ireland,Europe,False
+2925,Flea Market - Cavan,Market,Cavan,Ireland,Europe,False
+2926,Paradise Beach - Kerry,Beach,Kerry,Ireland,Europe,False
+2927,Art Gallery - Kerry,Museum,Kerry,Ireland,Europe,False
+2928,Cultural Heritage Center - Kerry,Museum,Kerry,Ireland,Europe,False
+2929,Ancient Temple - Kerry,Temple,Kerry,Ireland,Europe,False
+2930,History Museum - Monte-Carlo,Museum,Monte-Carlo,Monaco,Europe,False
+2931,Flea Market - Monte-Carlo,Market,Monte-Carlo,Monaco,Europe,False
+2932,Art Gallery - Monte-Carlo,Museum,Monte-Carlo,Monaco,Europe,False
+2933,Farmers' Market - Monte-Carlo,Market,Monte-Carlo,Monaco,Europe,False
+2934,Art Gallery - Monaco,Museum,Monaco,Monaco,Europe,False
+2935,Eco Park - Monaco,Park,Monaco,Monaco,Europe,False
+2936,Art Gallery - Monaco,Museum,Monaco,Monaco,Europe,False
+2937,Sunset Cove - Monaco,Beach,Monaco,Monaco,Europe,False
+2938,National Park - Beverwijk,Park,Beverwijk,Netherlands,Europe,False
+2939,Sacred Shrine - Beverwijk,Temple,Beverwijk,Netherlands,Europe,False
+2940,Local Bazaar - Beverwijk,Market,Beverwijk,Netherlands,Europe,False
+2941,Eco Park - Beverwijk,Park,Beverwijk,Netherlands,Europe,False
+2942,Flea Market - Huizen,Market,Huizen,Netherlands,Europe,False
+2943,Grand Mosque - Huizen,Temple,Huizen,Netherlands,Europe,False
+2944,National Park - Huizen,Park,Huizen,Netherlands,Europe,False
+2945,Science Museum - Huizen,Museum,Huizen,Netherlands,Europe,False
+2946,History Museum - Roosendaal,Museum,Roosendaal,Netherlands,Europe,False
+2947,Cathedral - Roosendaal,Temple,Roosendaal,Netherlands,Europe,False
+2948,Botanical Garden - Roosendaal,Park,Roosendaal,Netherlands,Europe,False
+2949,Farmers' Market - Roosendaal,Market,Roosendaal,Netherlands,Europe,False
+2950,Flea Market - Isle of Mull,Market,Isle of Mull,United Kingdom,Europe,False
+2951,Farmers' Market - Isle of Mull,Market,Isle of Mull,United Kingdom,Europe,False
+2952,Cultural Heritage Center - Isle of Mull,Museum,Isle of Mull,United Kingdom,Europe,False
+2953,Ancient Temple - Isle of Mull,Temple,Isle of Mull,United Kingdom,Europe,False
+2954,Night Market - Tadworth,Market,Tadworth,United Kingdom,Europe,False
+2955,Science Museum - Tadworth,Museum,Tadworth,United Kingdom,Europe,False
+2956,Science Museum - Tadworth,Museum,Tadworth,United Kingdom,Europe,False
+2957,Local Bazaar - Tadworth,Market,Tadworth,United Kingdom,Europe,False
+2958,Crystal Bay - Churchdown,Beach,Churchdown,United Kingdom,Europe,False
+2959,Cultural Heritage Center - Churchdown,Museum,Churchdown,United Kingdom,Europe,False
+2960,Cathedral - Churchdown,Temple,Churchdown,United Kingdom,Europe,False
+2961,Ancient Temple - Churchdown,Temple,Churchdown,United Kingdom,Europe,False
+2962,Ancient Temple - Sanaa,Temple,Sanaa,Yemen,Asia,False
+2963,Science Museum - Sanaa,Museum,Sanaa,Yemen,Asia,False
+2964,Botanical Garden - Sanaa,Park,Sanaa,Yemen,Asia,False
+2965,Botanical Garden - Sanaa,Park,Sanaa,Yemen,Asia,False
