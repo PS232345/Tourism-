@@ -3,27 +3,30 @@ import streamlit as st, pandas as pd, plotly.express as px
 import core
 
 st.set_page_config(page_title="Nusantara Trip Lab", page_icon="🌴", layout="wide")
-px.defaults.template = "plotly_white"
-px.defaults.color_discrete_sequence = ["#0E9AA7", "#E4572E", "#FFD166", "#3DA5D9", "#6A4C93", "#06D6A0"]
+px.defaults.template = "plotly_dark"
+px.defaults.color_discrete_sequence = ["#2EC4B6", "#FF7A59", "#FFD166", "#4CC9F0", "#B388EB", "#06D6A0"]
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
 html,body,[class*="css"]{font-family:'Poppins',sans-serif}
-.hero{background:linear-gradient(120deg,#0E9AA7,#3DA5D9,#E4572E,#FFB703);background-size:300% 300%;animation:g 12s ease infinite;
- padding:30px 36px;border-radius:24px;color:#fff;margin-bottom:16px;box-shadow:0 10px 30px #0E9AA755}
+.stApp{background:radial-gradient(circle at 12% 0%,#133a63 0%,#0B1426 42%,#070D1A 100%)}
+.hero{background:linear-gradient(120deg,#0b7285,#3b5bdb,#c2255c,#f08c00);background-size:300% 300%;animation:g 14s ease infinite;
+ padding:30px 36px;border-radius:24px;color:#fff;margin-bottom:16px;box-shadow:0 12px 40px #3b5bdb55;border:1px solid #ffffff30}
 @keyframes g{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
 .hero h1{margin:0;font-size:2.5rem;font-weight:800;color:#fff}.hero p{margin:6px 0 0;font-size:1.05rem;opacity:.95}
-.chip{display:inline-block;background:#ffffff38;border-radius:20px;padding:4px 14px;margin:10px 8px 0 0;font-size:.85rem;font-weight:600}
-[data-testid="stMetric"]{background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 4px 14px #0001;border-top:5px solid #E4572E}
+.chip{display:inline-block;background:#ffffff26;border:1px solid #ffffff33;border-radius:20px;padding:4px 14px;margin:10px 8px 0 0;font-size:.85rem;font-weight:600}
+[data-testid="stMetric"]{background:linear-gradient(145deg,#16264a,#101c36);border-radius:16px;padding:12px 16px;border:1px solid #ffffff1a;border-top:4px solid #2EC4B6;box-shadow:0 6px 20px #0006}
 .stTabs [data-baseweb="tab"]{font-weight:600;font-size:1.05rem}
-.card{background:#fff;border-radius:18px;padding:14px 18px;margin-bottom:12px;box-shadow:0 4px 16px #0001;border-left:7px solid #0E9AA7;transition:.2s}
-.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px #0002}.card h4{margin:0 0 4px;font-weight:600}
-.pill{display:inline-block;background:#FDEBD0;border-radius:12px;padding:2px 10px;font-size:.78rem;margin-right:6px}
-.small{opacity:.75;font-size:.88rem}.persona{color:#fff;border-radius:22px;padding:22px 26px;box-shadow:0 8px 24px #0002;margin-bottom:12px}
+.card{background:linear-gradient(145deg,#16264a,#101c36);border:1px solid #ffffff1a;border-left:6px solid #2EC4B6;border-radius:18px;padding:14px 18px;margin-bottom:12px;box-shadow:0 6px 20px #0006;transition:.2s;color:#EAF2FF}
+.card:hover{transform:translateY(-3px);border-left-color:#FFD166;box-shadow:0 10px 28px #2EC4B633}.card h4{margin:0 0 4px;font-weight:600;color:#fff}
+.pill{display:inline-block;background:#2EC4B622;color:#7ff3e6;border:1px solid #2EC4B655;border-radius:12px;padding:2px 10px;font-size:.78rem;margin-right:6px}
+.small{opacity:.78;font-size:.88rem}.persona{color:#fff;border-radius:22px;padding:22px 26px;box-shadow:0 10px 30px #0008;margin-bottom:12px;border:1px solid #ffffff30}
 .persona h2{color:#fff;margin:2px 0 4px;font-weight:800}
 </style>""", unsafe_allow_html=True)
 
 def show(fig, h=None):
-    fig.update_layout(paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font_family="Poppins", height=h, margin=dict(t=50, b=10, l=10, r=10))
+    fig.update_layout(paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)", font_family="Poppins", font_color="#EAF2FF", height=h, margin=dict(t=50, b=10, l=10, r=10))
+    if any("geo" in t.type or t.type == "choropleth" for t in fig.data):
+        fig.update_geos(bgcolor="rgba(0,0,0,0)", showland=True, landcolor="#1B2A49", showcountries=True, countrycolor="#33466F", showocean=False, showframe=False, showcoastlines=False)
     st.plotly_chart(fig, width="stretch")
 
 @st.cache_data
@@ -83,13 +86,13 @@ with tab1:
             for i, r in top.iterrows():
                 st.markdown(f'<div class="card"><div style="display:flex;gap:16px;align-items:center"><div style="font-size:2.4rem">{TYPE_E.get(r.AttractionType,"📍")}</div>'
                             f'<div style="flex:1"><h4>#{i+1} {html.escape(r.Attraction)}</h4><span class="pill">{r.AttractionType}</span><span class="pill">📍 {r.Destination}</span>'
-                            f'<div style="margin-top:6px;color:#E4572E;letter-spacing:2px">{"★"*round(r.Pred)}{"☆"*(5-round(r.Pred))} <span class="small" style="color:#17324D;letter-spacing:0">{r.Pred:.1f}/5 predicted</span></div>'
-                            f'<div class="small">💡 {r.Why}</div></div><div style="text-align:center"><div style="font-size:1.7rem;font-weight:800;color:#0E9AA7">{int(r.Match)}%</div><div class="small">match</div></div></div></div>', unsafe_allow_html=True)
+                            f'<div style="margin-top:6px;color:#FFD166;letter-spacing:2px">{"★"*round(r.Pred)}{"☆"*(5-round(r.Pred))} <span class="small" style="color:#EAF2FF;letter-spacing:0">{r.Pred:.1f}/5 predicted</span></div>'
+                            f'<div class="small">💡 {r.Why}</div></div><div style="text-align:center"><div style="font-size:1.7rem;font-weight:800;color:#2EC4B6">{int(r.Match)}%</div><div class="small">match</div></div></div></div>', unsafe_allow_html=True)
         else:
             st.info("👈 Pick a month, a few places or vibes you like, and hit **Match my trip** to reveal your travel persona.")
             cols = st.columns(5)
             for c, (m, (e, t, *_)) in zip(cols, PERSONA.items()):
-                c.markdown(f'<div class="card" style="text-align:center;border-left:0;border-top:6px solid #E4572E"><div style="font-size:2rem">{e}</div><b>{t}</b><div class="small">{m}</div></div>', unsafe_allow_html=True)
+                c.markdown(f'<div class="card" style="text-align:center;border-left:0;border-top:6px solid #FF7A59"><div style="font-size:2rem">{e}</div><b>{t}</b><div class="small">{m}</div></div>', unsafe_allow_html=True)
 
 # ---------------- TAB 2: world explorer ----------------
 with tab2:
@@ -138,7 +141,7 @@ with tab3:
     hm = pd.crosstab(f.Destination, f.VisitMonth, normalize="index").mul(100).round(1); hm.columns = core.MONTHS
     with a: show(px.imshow(hm, text_auto=True, color_continuous_scale="YlOrRd", title="Seasonality: % of visits by month"), 330)
     y = df.groupby("VisitYear").size().reset_index(name="Visits")
-    with b: show(px.area(y, x="VisitYear", y="Visits", title="Visits by year (2020 COVID collapse)").update_traces(line_color="#E4572E"), 330)
+    with b: show(px.area(y, x="VisitYear", y="Visits", title="Visits by year (2020 COVID collapse)").update_traces(line_color="#FF7A59"), 330)
     a, b = st.columns(2)
     mt = pd.crosstab(f.AttractionType, f.VisitMode, normalize="index").mul(100).round(0)
     with a: show(px.imshow(mt, text_auto=True, color_continuous_scale="Teal", title="Who visits what? (% of each type)"), 460)
@@ -148,7 +151,7 @@ with tab3:
     geo["lat"] = geo.Destination.map({"Bali": -8.41, "Malang (East Java)": -7.98, "Yogyakarta": -7.80})
     geo["lon"] = geo.Destination.map({"Bali": 115.19, "Malang (East Java)": 112.63, "Yogyakarta": 110.36})
     show(px.scatter_geo(geo, lat="lat", lon="lon", size="Visits", color="Rating", hover_name="Destination", color_continuous_scale="Sunset", title="Destination hotspots")
-         .update_geos(fitbounds="locations", showcountries=True, showland=True, landcolor="#FDEBD0"), 380)
+         .update_geos(fitbounds="locations"), 380)
 
 # ---------------- TAB 4: model lab ----------------
 with tab4:
